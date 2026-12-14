@@ -1,4 +1,9 @@
 (() => {
+  // Keep links to the former cover section working.
+  if (location.hash === '#covers') {
+    location.replace('index.html?menu=4');
+    return;
+  }
   const controls = document.querySelector('.toolbar fieldset');
   const viewer = document.querySelector('.art-viewer');
   const stage = viewer.querySelector('.viewer-stage');
@@ -36,8 +41,8 @@
   function highlight() {
     const edge = controls.closest('.toolbar').getBoundingClientRect().bottom + 50;
     let active = sections.findLastIndex(section => section.getBoundingClientRect().top <= edge);
-    if (window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2) {
-      active = Math.max(sections.length - 2, sections.findIndex(section => '#' + section.id === location.hash));
+    if (location.hash === '#pdf' && window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2) {
+      active = sections.length - 1;
     }
     links.forEach((link, i) => {
       if (i === Math.max(0,active)) link.setAttribute('aria-current','location');

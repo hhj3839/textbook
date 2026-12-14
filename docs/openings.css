@@ -26,7 +26,6 @@ h2 span { color: #116048; font-size: .68em; flex: none; border-right: 1px solid 
 h2 a { margin-left: auto; }
 h2 a, .downloads a { font-size: 14px; color: #145641; text-decoration: underline; text-underline-offset: 4px; letter-spacing: 0; }
 .grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px; }
-#covers .grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
 figcaption { padding-top: 9px; color: #34443d; font-size: 15px; font-weight: 700; }
 .art { display: block; cursor: zoom-in; }
 .art:hover + figcaption { text-decoration: underline; text-underline-offset: 4px; }
@@ -53,7 +52,7 @@ figcaption { padding-top: 9px; color: #34443d; font-size: 15px; font-weight: 700
   .toolbar nav { font-size: 14px; gap: 4px; }
   fieldset label { text-align: center; flex: 1; padding-inline: 4px; }
   section { scroll-margin-top: 104px; padding-block: 20px 28px; }
-  .grid, #covers .grid { grid-template-columns: minmax(0,1fr); gap: 18px; }
+  .grid { grid-template-columns: minmax(0,1fr); gap: 18px; }
   figcaption { font-size: 14px; padding-top: 5px; }
   .downloads { gap: 12px; justify-content: space-between; }
   .downloads h3 { width: 100%; }
