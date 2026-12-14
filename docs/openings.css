@@ -25,7 +25,7 @@ h2 { font-size: clamp(22px,2vw,32px); gap: .65em; margin-bottom: 16px; line-heig
 h2 span { color: #116048; font-size: .68em; flex: none; border-right: 1px solid #b2c7bd; padding-right: .9em; }
 h2 a { margin-left: auto; }
 h2 a, .downloads a { font-size: 14px; color: #145641; text-decoration: underline; text-underline-offset: 4px; letter-spacing: 0; }
-.grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px; }
+.grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(14px,1.4vw,22px); }
 figcaption { padding-top: 9px; color: #34443d; font-size: 15px; font-weight: 700; }
 .art { display: block; cursor: zoom-in; }
 .art:hover + figcaption { text-decoration: underline; text-underline-offset: 4px; }
@@ -45,6 +45,12 @@ figcaption { padding-top: 9px; color: #34443d; font-size: 15px; font-weight: 700
 .downloads { padding: 16px 0; gap: 12px 26px; flex-wrap: wrap; border-top: 1px solid #e6ebe9; }
 .downloads h3 { min-width: 150px; font-size: 16px; }
 #pdf { padding-bottom: 68px; }
+.eyes { padding-block: 16px; border-top: 1px solid var(--rule); }
+.eyes summary { color: #145641; cursor: pointer; font-weight: 700; }
+.eyes img { display: block; width: 100%; height: auto; margin-top: 16px; cursor: zoom-in; }
+@media(max-width: 900px) {
+  .grid { grid-template-columns: minmax(0,1fr); gap: 18px; }
+}
 @media(max-width: 760px) {
   body > header { padding-block: 22px 14px; }
   .toolbar { flex-direction: column; gap: 6px; padding: 4px 0 10px; }
@@ -52,7 +58,6 @@ figcaption { padding-top: 9px; color: #34443d; font-size: 15px; font-weight: 700
   .toolbar nav { font-size: 14px; gap: 4px; }
   fieldset label { text-align: center; flex: 1; padding-inline: 4px; }
   section { scroll-margin-top: 104px; padding-block: 20px 28px; }
-  .grid { grid-template-columns: minmax(0,1fr); gap: 18px; }
   figcaption { font-size: 14px; padding-top: 5px; }
   .downloads { gap: 12px; justify-content: space-between; }
   .downloads h3 { width: 100%; }
