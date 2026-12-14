@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.5; }
+body > header, main { max-width: 1500px; margin: auto; padding-inline: clamp(18px,5vw,80px); }
+body > header { padding-top: 35px; padding-bottom: 20px; }
+h1, h2, h3, figure { margin: 0; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible, label:has(:focus-visible) { outline: 3px solid #00745d; outline-offset: 3px; }
+.gallery-tools a { font-weight: 700; }
+.toolbar, .toolbar nav, fieldset, h2, .downloads { display: flex; align-items: center; }
+.toolbar {
+  position: sticky; top: 0; z-index: 1; justify-content: space-between;
+  background: white; border-block: 1px solid var(--rule); padding: 10px 0;
+}
+.toolbar nav { gap: clamp(12px,2.2vw,34px); font-size: 15px; font-weight: 700; }
+.toolbar a { padding-block: 9px; }
+.toolbar a:is(:hover,[aria-current]) { color: #00664e; text-decoration: underline 2px; text-underline-offset: 6px; }
+fieldset { padding: 3px; margin: 0; border: 0; border-radius: 6px; background: #edf2ef; }
+fieldset[hidden] { display: none; }
+legend, fieldset input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+fieldset label { padding: 8px 16px; font-size: 14px; cursor: pointer; border-radius: 4px; }
+fieldset label:has(:checked) { background: #145641; color: #fff; font-weight: 700; }
+section { scroll-margin-top: 76px; padding-block: 25px 38px; }
+section + section { border-top: 1px solid var(--rule); }
+h2 { font-size: clamp(22px,2vw,32px); gap: .65em; margin-bottom: 16px; line-height: 1.35; }
+h2 span { color: #116048; font-size: .68em; flex: none; border-right: 1px solid #b2c7bd; padding-right: .9em; }
+h2 a { margin-left: auto; }
+h2 a, .downloads a { font-size: 14px; color: #145641; text-decoration: underline; text-underline-offset: 4px; letter-spacing: 0; }
+.grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px; }
+#covers .grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+figcaption { padding-top: 9px; color: #34443d; font-size: 15px; font-weight: 700; }
+.art { display: block; cursor: zoom-in; }
+.art:hover + figcaption { text-decoration: underline; text-underline-offset: 4px; }
+.art, .viewer-stage { position: relative; aspect-ratio: 14/9; overflow: hidden; touch-action: pan-y pinch-zoom; }
+.art img, .viewer-stage img { display: block; width: 100%; height: 100%; margin: 0; object-fit: fill; }
+.viewer-stage { margin: 8px auto; width: min(100%, (95dvh - 140px) * 14 / 9); }
+/* Match the approved 426 mm placement, clipped to the 420 mm sheet. */
+.align-fold img { width: 101.428571%; height: 101.428571%; position: absolute; top: -.7142857%; left: 0; }
+[data-mode="fold"] :is(.art,.viewer-stage)::after {
+  content: ""; position: absolute; inset: 0 auto 0 50%; pointer-events: none;
+  border-left: 2px dashed #ca1341; background: white; transform: translateX(-50%);
+}
+.leaf { position: absolute; inset: 0; overflow: hidden; }
+[data-mode="split"] .leaf:first-child { right: 2%; clip-path: inset(0 50% 0 0); }
+[data-mode="split"] .leaf + .leaf { left: 2%; clip-path: inset(0 0 0 50%); }
+[data-mode="split"] :is(.art,.viewer-stage) { aspect-ratio: 14 / 8.82; }
+.downloads { padding: 16px 0; gap: 12px 26px; flex-wrap: wrap; border-top: 1px solid #e6ebe9; }
+.downloads h3 { min-width: 150px; font-size: 16px; }
+#pdf { padding-bottom: 68px; }
+@media(max-width: 760px) {
+  body > header { padding-block: 22px 14px; }
+  .toolbar { flex-direction: column; gap: 6px; padding: 4px 0 10px; }
+  .toolbar nav, fieldset { width: 100%; justify-content: space-between; }
+  .toolbar nav { font-size: 14px; gap: 4px; }
+  fieldset label { text-align: center; flex: 1; padding-inline: 4px; }
+  section { scroll-margin-top: 104px; padding-block: 20px 28px; }
+  .grid, #covers .grid { grid-template-columns: minmax(0,1fr); gap: 18px; }
+  figcaption { font-size: 14px; padding-top: 5px; }
+  .downloads { gap: 12px; justify-content: space-between; }
+  .downloads h3 { width: 100%; }
+  h2 { font-size: clamp(18px,5vw,23px); flex-wrap: wrap; }
+  .downloads a, h2 a { font-size: 13px; }
+}
+@media(max-height: 450px) { .toolbar { position: static; } }

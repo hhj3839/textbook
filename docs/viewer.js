@@ -23,6 +23,7 @@
     photo.alt = name;
     photo.classList.toggle('front-page', link.querySelector('img').classList.contains('front-page'));
     photo.src = link.href;
+    viewer.dispatchEvent(new CustomEvent('artchange', {detail: link}));
     viewer.querySelector('strong').textContent = name;
     viewer.querySelector('output').textContent = (index + 1) + ' / ' + items.length;
     prev.disabled = next.disabled = items.length < 2;
@@ -50,9 +51,10 @@
       move(event.key === 'ArrowLeft' ? -1 : 1);
     }
   };
-  photo.ontouchstart = event => { start = event.touches.length === 1 ? event.touches[0] : null; };
-  photo.ontouchcancel = () => { start = null; };
-  photo.ontouchend = event => {
+  const stage = viewer.querySelector('.viewer-stage');
+  stage.ontouchstart = event => { start = event.touches.length === 1 ? event.touches[0] : null; };
+  stage.ontouchcancel = () => { start = null; };
+  stage.ontouchend = event => {
     if (!start) return;
     const dx = event.changedTouches[0].clientX - start.clientX;
     const dy = event.changedTouches[0].clientY - start.clientY;
