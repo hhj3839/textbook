@@ -36,8 +36,10 @@
     const link = event.target.closest('.grid a');
     if (!link || !link.querySelector('img') || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    const scope = link.closest('dialog') || document.querySelector('main');
-    items = [...scope.querySelectorAll('.grid a')].filter(a => !a.closest('[hidden]'));
+    const group = link.closest('[data-viewer-group]');
+    const scope = group || link.closest('dialog') || document.querySelector('main');
+    items = [...scope.querySelectorAll('.grid a')].filter(a =>
+      !a.closest('[hidden]') && a.closest('[data-viewer-group]') === group);
     index = items.indexOf(link);
     show();
     viewer.showModal();

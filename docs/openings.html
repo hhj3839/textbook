@@ -6,7 +6,7 @@
   <title>단원도입 · 목사고을 우리 나주</title>
   <link rel="stylesheet" href="editorial.css?v=7">
   <link rel="stylesheet" href="viewer.css">
-  <link rel="stylesheet" href="openings.css?v=3">
+  <link rel="stylesheet" href="openings.css?v=4">
 </head>
 <body>
   <header>
@@ -16,6 +16,7 @@
   <main>
     <div class="toolbar">
       <nav aria-label="그림 바로가기">
+        <a href="#overview" hidden>모아보기</a>
         <a href="#unit-1">1단원</a>
         <a href="#unit-2">2단원</a>
         <a href="#unit-3">3단원</a>
@@ -29,6 +30,19 @@
         <label><input type="radio" name="mode" value="split">낱쪽</label>
       </fieldset>
     </div>
+    <section id="overview" aria-labelledby="overview-title" hidden>
+      <div class="overview-tools">
+        <h2 id="overview-title">단원 모아보기</h2>
+        <fieldset>
+          <legend>모아볼 화풍</legend>
+          <label><input type="radio" name="style" value="naju" checked>나주교재그림체</label>
+          <label><input type="radio" name="style" value="gouache">펜선·수채·과슈</label>
+          <label><input type="radio" name="style" value="original">기존버전</label>
+        </fieldset>
+        <a class="overview-pdf">한 장 PDF ↓</a>
+      </div>
+      <div class="grid" data-viewer-group></div>
+    </section>
     <section id="unit-1" aria-labelledby="title-1">
       <h2 id="title-1"><span>1단원</span> 우리가 사는 곳</h2>
       <div class="grid">
@@ -152,7 +166,7 @@
       </details>
     </section>
   </main>
-  <script src="viewer.js?v=6"></script>
-  <script src="openings.js?v=2"></script>
+  <script src="viewer.js?v=7"></script>
+  <script src="openings.js?v=3"></script>
 </body>
 </html>
