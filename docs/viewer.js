@@ -179,8 +179,9 @@ stage.ontouchend = event => {
 
 // Support bookmarked views from the previous gallery.
 const view = new URLSearchParams(location.search).get('view');
-if (document.querySelector('.index') && ['spread', 'back'].includes(view)) {
-  openImage(document.querySelector('.index .grid a:target') || document.querySelector('.index .grid a'), view);
+if (document.querySelector('.index') && ['front', 'spread', 'back'].includes(view)) {
+  const cover = document.getElementById(location.hash.slice(1));
+  openImage(cover?.matches('.index .grid a') ? cover : document.querySelector('.index .grid a'), view);
 }
 if (location.hash === '#pdf' && document.querySelector('#pdf')) document.querySelector('#pdf').open = true;
 if (location.hash === '#covers') location.replace('index.html');
