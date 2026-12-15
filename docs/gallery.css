@@ -92,7 +92,9 @@ b { color: var(--green); margin-right: .32em; font-variant-numeric: tabular-nums
   justify-content: space-between;
   margin-bottom: 12px;
 }
-.openings .filter { margin: 0; }
+.openings .filter { margin: 0; flex-wrap: wrap; }
+.opening-tools { min-width: min(100%, 660px); }
+.opening-tools #expand-grid { flex-shrink: 0; }
 #expand-grid {
   display: flex;
   align-items: center;
@@ -190,6 +192,7 @@ dialog::backdrop { background: rgb(14 24 21 / 76%); }
   .actions a { padding-block: 12px; }
 }
 @media (max-width: 480px) {
+  .openings .filter { display: grid; grid-template-columns: repeat(2, 1fr); flex: 1; }
   .openings .grid b { display: block; }
   .openings { --controls: 298px; }
   .expanded-grid .openings { --controls: 168px; --gutter: 5px; }
