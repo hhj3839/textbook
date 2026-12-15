@@ -63,7 +63,14 @@ b { color: var(--green); margin-right: .32em; font-variant-numeric: tabular-nums
 .grid span { display: block; margin-top: 9px; font-size: 15px; letter-spacing: -.025em; }
 .grid a:hover span { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
 .index { margin-top: clamp(24px, 3vw, 42px); }
-.index .grid { grid-template-columns: repeat(5,minmax(0,1fr)); gap: clamp(16px, 1.6vw, 24px); }
+.index .grid {
+  --gap: clamp(16px, 1.6vw, 24px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px var(--gap);
+}
+.index .grid a { width: calc((100% - 3 * var(--gap)) / 4); }
 .index img {
   aspect-ratio: 7 / 9;
   box-shadow: 0 1px 3px #1e351822, 0 7px 18px #1e351810;
@@ -155,10 +162,8 @@ dialog::backdrop { background: rgb(14 24 21 / 76%); }
 }
 .actions a:hover { background: #0c503d; }
 [hidden] { display: none !important; }
-@media (max-width: 1100px) {
-  .index .grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
-}
 @media (max-width: 960px) {
+  .index .grid a { width: calc((100% - var(--gap)) / 2); }
   .characters .grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
   .illustrations .grid:not(.wide) { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
@@ -168,11 +173,12 @@ dialog::backdrop { background: rgb(14 24 21 / 76%); }
   nav a { font-size: 15px; padding: 14px 2px 11px; }
   main { margin-top: 20px; }
   h2 { font-size: 17px; margin-bottom: 10px; }
-  .index .grid, .wide { grid-template-columns: 1fr; gap: 22px; }
+  .wide { grid-template-columns: 1fr; gap: 22px; }
+  .index .grid a { width: 100%; }
   .openings { --gutter: 10px; --controls: 264px; }
   .openings .grid span { font-size: 13px; line-height: 1.4; }
   .openings .filter button { flex: 0 1 auto; padding-inline: 10px; font-size: 14px; }
-  .index .grid { max-width: 380px; margin-inline: auto; }
+  .index .grid { max-width: 380px; margin-inline: auto; gap: 22px; }
   .index span, .grid span { font-size: 14px; margin-top: 7px; }
   .characters .grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px 12px; }
   .filter { margin-bottom: 16px; }
