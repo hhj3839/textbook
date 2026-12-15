@@ -26,12 +26,14 @@
     const figure = document.createElement('figure');
     const caption = document.createElement('figcaption');
     if (comparing) {
-      const version = style === 'naju' ? '나주교재 원본' : '통일본';
+      const version = {naju: '나주교재 원본', original: '기존버전', unified: '통일본'}[style];
       caption.append(unit.querySelector('h2 span').cloneNode(true),
         unchanged ? '원본과 통일본 동일' : version);
       if (unchanged) figure.className = 'unchanged';
     } else {
-      caption.append(...unit.querySelector('h2').cloneNode(true).childNodes);
+      const title = unit.querySelector('h2').cloneNode(true);
+      title.querySelector('a')?.remove();
+      caption.append(...title.childNodes);
       if (style === 'unified' && unchanged) caption.querySelector('span').append(' · 원본 유지');
     }
     figure.append(art, caption);
@@ -48,7 +50,8 @@
     const figures = units.flatMap(unit => {
       if (!comparing) return makeFigure(unit, style, false);
       if (unit.id === 'unit-3') return makeFigure(unit, 'naju', true);
-      return ['naju', 'unified'].map(version => makeFigure(unit, version, true));
+      const baseline = unit.id === 'unit-1' ? 'original' : 'naju';
+      return [baseline, 'unified'].map(version => makeFigure(unit, version, true));
     });
     overview.querySelector('.grid').replaceChildren(...figures);
     const pdf = overview.querySelector('.overview-pdf');
