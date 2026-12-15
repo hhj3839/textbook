@@ -36,6 +36,7 @@
       caption.append(...title.childNodes);
       if (style === 'unified' && unchanged) caption.querySelector('span').append(' · 원본 유지');
     }
+    if (unit.id === 'unit-1' && style === 'unified') caption.querySelector('span').append(' · 새 그림');
     figure.append(art, caption);
     return figure;
   }
@@ -107,6 +108,12 @@
 
   const links = [...document.querySelectorAll('.toolbar nav a')];
   const sections = links.map(a => document.querySelector(a.hash));
+  const detail = document.querySelector('#unit-1-detail');
+  function openDetail() {
+    if (location.hash === '#' + detail.id) detail.open = true;
+  }
+  window.addEventListener('hashchange', openDetail);
+  openDetail();
   function highlight() {
     const edge = controls.closest('.toolbar').getBoundingClientRect().bottom + 50;
     let active = sections.findLastIndex(section => section.getBoundingClientRect().top <= edge);

@@ -48,6 +48,21 @@ figcaption { padding-top: 9px; color: #34443d; font-size: 15px; font-weight: 700
 .eyes { padding-block: 16px; border-top: 1px solid var(--rule); }
 .eyes summary { color: #145641; cursor: pointer; font-weight: 700; }
 .eyes img { display: block; width: 100%; height: auto; margin-top: 16px; cursor: zoom-in; }
+.detail-study { margin-bottom: 16px; scroll-margin-top: 110px; }
+.detail-study summary { color: #145641; cursor: pointer; font-size: 15px; font-weight: 700; }
+.detail-study summary:hover { text-decoration: underline; text-underline-offset: 4px; }
+.detail-study .samples {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(6px, 1vw, 16px); max-width: 930px; margin: 16px auto 24px;
+}
+.samples a { display: grid; gap: 8px; text-align: center; font-size: clamp(12px, 2.6vw, 16px); font-weight: 700; }
+.samples a:nth-child(2) { color: #116048; }
+.samples a:hover { text-decoration: underline; }
+.samples span { position: relative; overflow: hidden; aspect-ratio: 1; cursor: zoom-in; }
+.samples img {
+  position: absolute; width: var(--zoom); height: auto; max-width: none;
+  left: 50%; top: 50%; transform: translate(var(--x),var(--y));
+}
 #overview:not([hidden]) {
   display: grid;
   grid-template-columns: 185px minmax(0, 1fr);
