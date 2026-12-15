@@ -9,23 +9,65 @@
   const stage = viewer.querySelector('.viewer-stage');
   const overview = document.querySelector('#overview');
   const units = [...document.querySelectorAll('section[id^="unit-"]')];
-  function renderOverview() {
-    const style = overview.querySelector(':checked').value;
-    const figures = units.map(unit => {
-      const art = unit.querySelector(`.art[href*="/${style}-"]`).cloneNode(true);
-      const img = art.querySelector('img');
-      // The source may already be in split mode. Start with a single image.
-      art.replaceChildren(img);
-      img.loading = 'eager';
-      const figure = document.createElement('figure');
-      const caption = document.createElement('figcaption');
+  const compare = document.querySelector('#compare-naju');
+  const styles = [...overview.querySelectorAll('input[name="style"]')];
+  const initial = new URLSearchParams(location.search).get('style');
+  const selected = styles.find(input => input.value === initial);
+  if (selected) selected.checked = true;
+
+  function makeFigure(unit, style, comparing) {
+    const unchanged = unit.id === 'unit-3';
+    const source = unchanged && style === 'unified' ? 'naju' : style;
+    const art = unit.querySelector(`.art[href*="/${source}-"]`).cloneNode(true);
+    const img = art.querySelector('img');
+    // The source may already be split. Rebuild the layout from one image.
+    art.replaceChildren(img);
+    img.loading = 'eager';
+    const figure = document.createElement('figure');
+    const caption = document.createElement('figcaption');
+    if (comparing) {
+      const version = style === 'naju' ? '나주교재 원본' : '통일본';
+      caption.append(unit.querySelector('h2 span').cloneNode(true),
+        unchanged ? '원본과 통일본 동일' : version);
+      if (unchanged) figure.className = 'unchanged';
+    } else {
       caption.append(...unit.querySelector('h2').cloneNode(true).childNodes);
-      figure.append(art, caption);
-      return figure;
+      if (style === 'unified' && unchanged) caption.querySelector('span').append(' · 원본 유지');
+    }
+    figure.append(art, caption);
+    return figure;
+  }
+
+  function renderOverview(comparing) {
+    const style = overview.querySelector(':checked').value;
+    compare.setAttribute('aria-pressed', String(comparing));
+    compare.textContent = comparing ? '모아보기' : '원본과 비교';
+    overview.classList.toggle('comparing', comparing);
+    overview.querySelector('h2').textContent = comparing ? '나주교재 비교' : '단원 모아보기';
+    overview.querySelector('fieldset').hidden = comparing;
+    const figures = units.flatMap(unit => {
+      if (!comparing) return makeFigure(unit, style, false);
+      if (unit.id === 'unit-3') return makeFigure(unit, 'naju', true);
+      return ['naju', 'unified'].map(version => makeFigure(unit, version, true));
     });
     overview.querySelector('.grid').replaceChildren(...figures);
-    overview.querySelector('.overview-pdf').href =
-      document.querySelector(`#pdf a[href*="/${style}-overview.pdf"]`).href;
+    const pdf = overview.querySelector('.overview-pdf');
+    const file = comparing ? 'unified-compare' : style + '-overview';
+    pdf.href = document.querySelector(`#pdf a[href*="/${file}.pdf"]`).href;
+    pdf.textContent = comparing ? '비교 PDF ↓' : '한 장 PDF ↓';
+    for (const frame of overview.querySelectorAll('.art')) layout(frame, document.body.dataset.mode === 'split');
+  }
+
+  function switchView(comparing) {
+    renderOverview(comparing);
+    const url = new URL(location.href);
+    url.searchParams.set('style', comparing ? 'compare' : overview.querySelector(':checked').value);
+    url.hash = 'overview';
+    history.replaceState(null, '', url);
+    if (overview.getBoundingClientRect().top < controls.closest('.toolbar').offsetHeight) {
+      overview.scrollIntoView();
+    }
+    highlight();
   }
 
   function layout(frame, split) {
@@ -51,13 +93,11 @@
     stage.classList.toggle('align-fold', event.detail.classList.contains('align-fold'));
     layout(stage, document.body.dataset.mode === 'split');
   });
-  renderOverview();
+  renderOverview(initial === 'compare');
   overview.hidden = false;
   document.querySelector('a[href="#overview"]').hidden = false;
-  overview.querySelector('fieldset').addEventListener('change', () => {
-    renderOverview();
-    setMode();
-  });
+  overview.querySelector('fieldset').addEventListener('change', () => switchView(false));
+  compare.addEventListener('click', () => switchView(!overview.classList.contains('comparing')));
   controls.hidden = false;
   controls.addEventListener('change', setMode);
   setMode();
