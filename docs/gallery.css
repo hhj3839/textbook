@@ -69,6 +69,13 @@ b { color: var(--green); margin-right: .32em; font-variant-numeric: tabular-nums
   box-shadow: 0 1px 3px #1e351822, 0 7px 18px #1e351810;
 }
 .index span { font-size: 16px; margin-top: 15px; font-weight: 600; }
+.openings {
+  max-width: clamp(720px, calc((100svh - 274px) * 1.5556 + 24px), 1180px);
+  margin: 16px auto 28px;
+}
+.openings .filter { justify-content: center; margin-bottom: 16px; }
+.openings .grid { gap: 16px 24px; margin-bottom: 18px; }
+.openings .grid span { margin-top: 5px; }
 .illustrations .grid:not(.wide) { grid-template-columns: repeat(4,minmax(0,1fr)); }
 .illustrations img { aspect-ratio: 3 / 2; }
 .wide img { aspect-ratio: 2 / 1; }
@@ -127,7 +134,10 @@ dialog::backdrop { background: rgb(14 24 21 / 76%); }
   nav a { font-size: 15px; padding: 14px 2px 11px; }
   main { margin-top: 20px; }
   h2 { font-size: 17px; margin-bottom: 10px; }
-  .index .grid, .openings .grid, .wide { grid-template-columns: 1fr; gap: 22px; }
+  .index .grid, .wide { grid-template-columns: 1fr; gap: 22px; }
+  .openings .grid { gap: 16px 10px; }
+  .openings .grid span { font-size: 13px; line-height: 1.4; }
+  .openings .filter button { flex: 0 1 auto; padding-inline: 10px; font-size: 14px; }
   .index .grid { max-width: 380px; margin-inline: auto; }
   .index span, .grid span { font-size: 14px; margin-top: 7px; }
   .characters .grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px 12px; }
@@ -138,6 +148,9 @@ dialog::backdrop { background: rgb(14 24 21 / 76%); }
   .actions, .sides { gap: 2px; }
   .actions a, dialog button { padding-inline: 10px; }
   .actions a { padding-block: 12px; }
+}
+@media (max-width: 480px) {
+  .openings .grid b { display: block; }
 }
 @media (max-height: 480px) and (orientation: landscape) {
   dialog { padding: 2px 8px; font-size: 14px; }

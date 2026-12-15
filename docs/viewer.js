@@ -1,20 +1,23 @@
-const filters = document.querySelectorAll('.filter button');
-function selectCharacter(name) {
-  for (const button of filters) {
-    button.setAttribute('aria-pressed', String(button.dataset.name === name));
+const filter = document.querySelector('.filter');
+if (filter) {
+  const filters = filter.querySelectorAll('button');
+  const groups = filter.parentElement.querySelectorAll('section');
+  const param = filter.dataset.param || 'character';
+  const url = new URL(location.href);
+  function selectGroup(name) {
+    for (const button of filters) {
+      button.setAttribute('aria-pressed', String(button.dataset.name === name));
+    }
+    for (const group of groups) group.hidden = group.id !== name;
   }
-  for (const group of document.querySelectorAll('.characters section')) {
-    group.hidden = group.id !== name;
-  }
-}
-if (filters.length) {
-  const name = new URLSearchParams(location.search).get('character');
-  const selected = [...filters].find(button => button.dataset.name === name);
-  selectCharacter((selected || filters[0]).dataset.name);
+  const selected = [...filters].find(button => button.dataset.name === url.searchParams.get(param));
+  selectGroup((selected || filters[0]).dataset.name);
   for (const button of filters) {
     button.onclick = () => {
-      selectCharacter(button.dataset.name);
-      history.replaceState(null, '', '?character=' + button.dataset.name);
+      selectGroup(button.dataset.name);
+      url.searchParams.set(param, button.dataset.name);
+      url.hash = '';
+      history.replaceState(null, '', url);
     };
   }
 }
@@ -73,7 +76,7 @@ async function show() {
   download.href = source.href;
   download.removeAttribute('target');
   if (source.origin === location.origin) {
-    photo.src = source.href;
+    photo.src = item.dataset.preview || source.href;
     return;
   }
 
