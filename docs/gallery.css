@@ -131,6 +131,8 @@ button:hover, .filter [aria-pressed=true], .sides [aria-pressed=true] {
 .characters .grid { grid-template-columns: repeat(5,minmax(0,1fr)); }
 .characters img { aspect-ratio: 1; padding: 10px; }
 .characters span { font-size: 14px; }
+.characters .grid.dialogue { grid-template-columns: 2fr 1fr; }
+.characters .dialogue .landscape { aspect-ratio: 2 / 1; }
 details { border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 summary { width: fit-content; padding: 15px 0; cursor: pointer; }
 details div { display: flex; flex-wrap: wrap; gap: 0 18px; align-items: center; }
@@ -183,6 +185,7 @@ dialog::backdrop { background: rgb(14 24 21 / 76%); }
   .index .grid { max-width: 380px; margin-inline: auto; gap: 22px; }
   .index span, .grid span { font-size: 14px; margin-top: 7px; }
   .characters .grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px 12px; }
+  .characters .grid.dialogue { grid-template-columns: 1fr; }
   .filter { margin-bottom: 16px; }
   .filter button { flex: 1; padding: 0; }
   details strong { width: 100%; }
