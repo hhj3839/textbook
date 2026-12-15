@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>단원도입 · 목사고을 우리 나주</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="gallery.css?v=2">
-  <script defer src="viewer.js?v=9"></script>
+  <link rel="stylesheet" href="gallery.css?v=3">
+  <script defer src="viewer.js?v=10"></script>
 </head>
 <body>
   <header>
@@ -19,10 +19,18 @@
     </nav>
   </header>
   <main class="openings" aria-label="단원도입">
-    <div class="filter" data-param="style" role="group" aria-label="단원 도입 그림 선택">
-      <button aria-pressed="true" data-name="popup" aria-controls="popup">팝업 지도</button>
-      <button aria-pressed="false" data-name="naju" aria-controls="naju">나주교재그림체</button>
-      <button aria-pressed="false" data-name="original" aria-controls="original">기존</button>
+    <div class="opening-tools">
+      <div class="filter" data-param="style" role="group" aria-label="단원 도입 그림 선택">
+        <button aria-pressed="true" data-name="popup" aria-controls="popup">팝업 지도</button>
+        <button aria-pressed="false" data-name="naju" aria-controls="naju">나주교재그림체</button>
+        <button aria-pressed="false" data-name="original" aria-controls="original">기존</button>
+      </div>
+      <button id="expand-grid" type="button" hidden>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M1 6V1h5M10 1h5v5M15 10v5h-5M6 15H1v-5"/>
+        </svg>
+        <span>네 장 크게 보기</span>
+      </button>
     </div>
     <section id="popup" class="grid" aria-label="팝업 지도">
       <a id="unit-1" data-preview="gallery/thumbs/popup-1.webp" href="gallery/openings/popup-1.png">

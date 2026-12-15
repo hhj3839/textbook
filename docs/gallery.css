@@ -70,12 +70,43 @@ b { color: var(--green); margin-right: .32em; font-variant-numeric: tabular-nums
 }
 .index span { font-size: 16px; margin-top: 15px; font-weight: 600; }
 .openings {
-  max-width: clamp(720px, calc((100svh - 274px) * 1.5556 + 24px), 1180px);
-  margin: 16px auto 28px;
+  --controls: 250px;
+  --gutter: 20px;
+  margin: 12px auto 24px;
 }
-.openings .filter { justify-content: center; margin-bottom: 16px; }
-.openings .grid { gap: 16px 24px; margin-bottom: 18px; }
-.openings .grid span { margin-top: 5px; }
+.opening-tools, .openings .grid, .openings details {
+  /* With two equal columns and two rows the images together still have a 14:9 ratio. */
+  max-width: calc((100svh - var(--controls)) * 14 / 9 + var(--gutter));
+  margin-inline: auto;
+}
+.opening-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.openings .filter { margin: 0; }
+#expand-grid {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--green);
+  border-radius: 6px;
+}
+.openings .grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px var(--gutter);
+  margin-bottom: 16px;
+}
+.openings .grid span { margin-top: 4px; }
+.expanded-grid { width: 98%; }
+.expanded-grid header, .expanded-grid details { display: none; }
+.expanded-grid .openings { --controls: 130px; --gutter: 10px; margin: 4px auto; }
+.expanded-grid .opening-tools { margin-bottom: 6px; }
+.expanded-grid .grid { row-gap: 6px; margin-bottom: 0; }
+.expanded-grid #expand-grid path { d: path("M2 2L14 14M14 2L2 14"); }
 .illustrations .grid:not(.wide) { grid-template-columns: repeat(4,minmax(0,1fr)); }
 .illustrations img { aspect-ratio: 3 / 2; }
 .wide img { aspect-ratio: 2 / 1; }
@@ -135,7 +166,7 @@ dialog::backdrop { background: rgb(14 24 21 / 76%); }
   main { margin-top: 20px; }
   h2 { font-size: 17px; margin-bottom: 10px; }
   .index .grid, .wide { grid-template-columns: 1fr; gap: 22px; }
-  .openings .grid { gap: 16px 10px; }
+  .openings { --gutter: 10px; --controls: 264px; }
   .openings .grid span { font-size: 13px; line-height: 1.4; }
   .openings .filter button { flex: 0 1 auto; padding-inline: 10px; font-size: 14px; }
   .index .grid { max-width: 380px; margin-inline: auto; }
@@ -151,6 +182,32 @@ dialog::backdrop { background: rgb(14 24 21 / 76%); }
 }
 @media (max-width: 480px) {
   .openings .grid b { display: block; }
+  .openings { --controls: 298px; }
+  .expanded-grid .openings { --controls: 168px; --gutter: 5px; }
+}
+@media (max-width: 520px), (max-height: 560px) {
+  .openings .filter { gap: 2px; }
+  .openings .filter button { font-size: 13px; padding-inline: 7px; }
+  #expand-grid { justify-content: center; width: 44px; padding: 0; }
+  #expand-grid span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+@media (max-height: 580px) and (orientation: landscape), (max-height: 480px) {
+  body:has(.openings) header { margin-top: 4px; flex-direction: row; align-items: center; }
+  body:has(.openings) nav a { padding-block: 8px; }
+  .openings { --controls: 174px; margin-top: 4px; }
+  .opening-tools { margin-bottom: 6px; }
+  .openings .grid { row-gap: 4px; }
+  .openings .grid span { margin-top: 2px; font-size: 13px; }
+  .expanded-grid .openings { --controls: 112px; }
+}
+@media (max-height: 580px) and (max-width: 580px) and (orientation: landscape), (max-height: 480px) and (max-width: 580px) {
+  body:has(.openings) h1 { display: none; }
+  body:has(.openings) nav { width: 100%; }
+}
+@media (max-height: 480px) {
+  .opening-tools { max-width: 420px; }
+  .openings .grid span { font-size: 0; }
+  .openings .grid b { display: block; font-size: 13px; }
 }
 @media (max-height: 480px) and (orientation: landscape) {
   dialog { padding: 2px 8px; font-size: 14px; }

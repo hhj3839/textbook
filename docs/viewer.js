@@ -1,7 +1,7 @@
 const filter = document.querySelector('.filter');
 if (filter) {
   const filters = filter.querySelectorAll('button');
-  const groups = filter.parentElement.querySelectorAll('section');
+  const groups = filter.closest('main').querySelectorAll('section');
   const param = filter.dataset.param || 'character';
   const url = new URL(location.href);
   function selectGroup(name) {
@@ -20,6 +20,22 @@ if (filter) {
       history.replaceState(null, '', url);
     };
   }
+}
+
+const expandGrid = document.querySelector('#expand-grid');
+if (expandGrid) {
+  expandGrid.hidden = false;
+  expandGrid.onclick = () => {
+    const expanded = document.body.classList.toggle('expanded-grid');
+    expandGrid.querySelector('span').textContent = expanded ? '돌아가기' : '네 장 크게 보기';
+    window.scrollTo(0, 0);
+  };
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !viewer.open && document.body.classList.contains('expanded-grid')) {
+      expandGrid.click();
+      expandGrid.focus();
+    }
+  });
 }
 
 const viewer = document.createElement('dialog');
