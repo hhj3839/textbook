@@ -53,10 +53,6 @@ viewer.innerHTML = `
     <button data-side="spread">펼친표지</button>
     <button data-side="back">뒷표지</button>
   </div>
-  <div class="sides dialogue-options" role="group" aria-label="말풍선 표시" hidden>
-    <button data-side="front">마스코트만</button>
-    <button data-side="dialogue">말풍선 포함</button>
-  </div>
   <div class="actions">
     <button aria-label="이전 그림">← 이전</button>
     <a download tabindex="0">원본 다운로드</a>
@@ -68,7 +64,6 @@ const stage = viewer.querySelector('.stage');
 const photo = stage.querySelector('img');
 const zoom = stage.querySelector('button');
 const sides = viewer.querySelector('.sides');
-const dialogueOptions = viewer.querySelector('.dialogue-options');
 const download = viewer.querySelector('a');
 const [previous, next] = viewer.querySelectorAll('.actions button');
 let items, index, side, objectURL, request;
@@ -86,14 +81,12 @@ async function show() {
   const thumb = item.querySelector('img');
   const source = new URL(item.dataset[side] || item.href, document.baseURI);
   sides.hidden = !item.dataset.spread;
-  dialogueOptions.hidden = !item.dataset.dialogue;
-  for (const button of viewer.querySelectorAll('[data-side]')) {
+  for (const button of sides.children) {
     button.setAttribute('aria-pressed', String(button.dataset.side === side));
   }
-  const description = side === 'dialogue' ? item.dataset.dialogueTitle : thumb.alt;
   viewer.querySelector('strong').textContent = sides.hidden
-    ? description.split(' — ')[0] : description;
-  photo.alt = sides.hidden ? description : description + ' ' + sides.querySelector('[aria-pressed=true]').textContent;
+    ? thumb.alt.split(' — ')[0] : thumb.alt;
+  photo.alt = sides.hidden ? thumb.alt : thumb.alt + ' ' + sides.querySelector('[aria-pressed=true]').textContent;
   download.textContent = '원본 다운로드';
   download.download = decodeURIComponent(source.pathname.split('/').pop());
   download.href = source.href;
@@ -135,7 +128,6 @@ function openImage(link, initialSide = 'front') {
 }
 function move(step) {
   index = (index + step + items.length) % items.length;
-  if (side === 'dialogue') side = 'front';
   show();
 }
 
@@ -145,7 +137,7 @@ document.addEventListener('click', event => {
   event.preventDefault();
   openImage(link);
 });
-for (const button of viewer.querySelectorAll('[data-side]')) {
+for (const button of sides.children) {
   button.onclick = () => {
     side = button.dataset.side;
     show();
