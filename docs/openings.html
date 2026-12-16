@@ -6,6 +6,16 @@
   <title>단원도입 · 목사고을 우리 나주</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="gallery.css?v=4">
+  <style>
+    .binding-link { color: var(--green); font-size: 14px; font-weight: 600; padding: 10px 6px; flex-shrink: 0; }
+    .binding-link:hover { text-decoration: underline; }
+    .openings:has(#walk[hidden]) .binding-link { display: none; }
+    @media (max-width: 760px) {
+      .openings:has(#walk:not([hidden])) .opening-tools { flex-wrap: wrap; min-width: 0; }
+      .openings:has(#walk:not([hidden])) .filter { flex: 1 0 100%; }
+      .openings:has(#walk:not([hidden])) .filter button { padding-inline: 6px; }
+    }
+  </style>
   <script defer src="viewer.js?v=10"></script>
 </head>
 <body>
@@ -26,6 +36,7 @@
         <button aria-pressed="false" data-name="naju" aria-controls="naju">나주교재그림체</button>
         <button aria-pressed="false" data-name="original" aria-controls="original">기존</button>
       </div>
+      <a class="binding-link" href="binding.html">제본 미리보기 →</a>
       <button id="expand-grid" type="button" hidden>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
           <path d="M1 6V1h5M10 1h5v5M15 10v5h-5M6 15H1v-5"/>
@@ -34,16 +45,16 @@
       </button>
     </div>
     <section id="walk" class="grid" aria-label="함께 걷는 나주">
-      <a id="walk-unit-1" data-preview="gallery/thumbs/walk-1.webp?v=290b3d98a" href="gallery/openings/walk-1.png?v=f61a0dc20">
-        <img src="gallery/thumbs/walk-1.webp?v=290b3d98a" alt="1단원 · 함께 걷는 나주 — 지도를 든 아이와 친구가 빛가람대교와 황포돛배, 한전 본사와 나주배박물관을 바라보는 모습">
+      <a id="walk-unit-1" data-preview="gallery/thumbs/walk-1.webp?v=3620aa608c" href="gallery/openings/walk-1.png?v=2b9f8402ef">
+        <img src="gallery/thumbs/walk-1.webp?v=3620aa608c" alt="1단원 · 함께 걷는 나주 — 지도를 든 아이와 친구가 빛가람대교와 황포돛배, 한전 본사와 나주배박물관을 바라보는 모습">
         <span><b>1단원</b> 우리가 사는 곳</span>
       </a>
       <a id="walk-unit-2" data-preview="gallery/thumbs/walk-2.webp?v=5dd5c3a60" href="gallery/openings/walk-2.png?v=45f65f4c2">
         <img src="gallery/thumbs/walk-2.webp?v=5dd5c3a60" alt="2단원 · 함께 걷는 나주 — 금성관과 옛 나주역이 보이는 마당에서 두 아이가 쪽빛으로 물들인 천을 들어 올리는 모습">
         <span><b>2단원</b> 일상에서 만나는 과거</span>
       </a>
-      <a id="walk-unit-3" data-preview="gallery/thumbs/walk-3.webp?v=989177ea4" href="gallery/openings/walk-3.png?v=2158e2a10">
-        <img src="gallery/thumbs/walk-3.webp?v=989177ea4" alt="3단원 · 함께 걷는 나주 — 감나무 아래에서 새 친구에게 꽃을 건네는 아이들과 아기 가족, 스마트팜과 무인민원발급기">
+      <a id="walk-unit-3" data-preview="gallery/thumbs/walk-3.webp?v=f8155a0f22" href="gallery/openings/walk-3.png?v=bf7650d6f8">
+        <img src="gallery/thumbs/walk-3.webp?v=f8155a0f22" alt="3단원 · 함께 걷는 나주 — 왼쪽에는 아기 가족을 맞이하는 이웃과 새 친구에게 꽃을 건네는 아이들, 오른쪽에는 스마트팜과 무인민원발급기, 스마트폰을 사용하는 주민들">
         <span><b>3단원</b> 사회 변화와 다양한 문화</span>
       </a>
       <a id="walk-unit-4" data-preview="gallery/thumbs/walk-4.webp?v=e30a5c407" href="gallery/openings/walk-4.png?v=a9f5a34b4">
@@ -107,7 +118,7 @@
     </section>
     <details id="pdf">
       <summary>PDF 내려받기</summary>
-      <div><strong>함께 걷는 나주</strong><a download href="gallery/openings/walk-overview.pdf?v=ad52da301">한눈에 보기</a><a download href="gallery/openings/walk-spreads.pdf?v=148528ac8">펼침면</a><a download href="gallery/openings/walk-fold.pdf?v=330d6d2f8">접힘선 표시</a><a download href="gallery/openings/walk-pages.pdf?v=0f8d71558">낱쪽</a></div>
+      <div><strong>함께 걷는 나주</strong><a download href="gallery/openings/walk-overview.pdf?v=22fdcd436a">한눈에 보기</a><a download href="gallery/openings/walk-spreads.pdf?v=5e83198bfa">펼침면</a><a download href="gallery/openings/walk-fold.pdf?v=b2e2f68b1b">접힘선 표시</a><a download href="gallery/openings/walk-pages.pdf?v=8c43052807">낱쪽</a><a download href="gallery/openings/walk-binding.pdf?v=93dc0266cb">제본 예상 및 가림 범위</a></div>
       <div><strong>팝업 지도</strong><a download href="gallery/openings/popup-overview.pdf?v=cb7d336d4">한눈에 보기</a><a download href="gallery/openings/popup-spreads.pdf?v=d2573f0b7">펼침면</a><a download href="gallery/openings/popup-fold.pdf?v=c73f50ce9">접힘선 표시</a><a download href="gallery/openings/popup-pages.pdf?v=e44ff0c99">낱쪽</a></div>
       <div><strong>나주교재그림체</strong><a download href="gallery/openings/unified-overview.pdf?v=b204e1382">한눈에 보기</a><a download href="gallery/openings/unified-spreads.pdf?v=59d0728cc">펼침면</a><a download href="gallery/openings/unified-fold.pdf?v=145d02c52">접힘선 표시</a><a download href="gallery/openings/unified-pages.pdf?v=227289e64">낱쪽</a></div>
       <div><strong>기존</strong><a download href="gallery/openings/original-overview.pdf">한눈에 보기</a><a download href="gallery/openings/original-spreads.pdf">펼침면</a><a download href="gallery/openings/original-fold.pdf">접힘선 표시</a><a download href="gallery/openings/original-pages.pdf">낱쪽</a></div>
