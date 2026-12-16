@@ -119,6 +119,10 @@ b { color: var(--green); margin-right: .32em; font-variant-numeric: tabular-nums
 .illustrations .grid:not(.wide,.mascots) { grid-template-columns: repeat(4,minmax(0,1fr)); }
 .illustrations img { aspect-ratio: 3 / 2; }
 .wide img { aspect-ratio: 2 / 1; }
+#unit-4-mascots img { aspect-ratio: 1; padding: 10px; }
+@media (min-width: 701px) {
+  .unit-four { grid-template-columns: 1fr 2fr 2fr; }
+}
 .illustrations .grid.mascots { grid-template-columns: repeat(3,minmax(0,1fr)); }
 .mascots img { padding: 10px; }
 .characters { margin-top: 18px; }
