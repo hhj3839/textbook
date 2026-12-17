@@ -241,3 +241,25 @@ dialog::backdrop { background: rgb(14 24 21 / 76%); }
   .actions { grid-column: 2; }
   dialog button { min-height: 32px; }
 }
+
+.illustrations .unit-heading {
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 16px;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:14px;
+}
+.unit-heading h2 { margin:0; }
+.unit-heading a { color:var(--green); font-size:14px; text-decoration:underline; text-underline-offset:4px; padding:6px 0; }
+.illustrations .grid.guide-art { grid-template-columns: 7fr 10fr 9.73fr; }
+.illustrations .grid.extra-art { grid-template-columns: 1fr 2fr; }
+.illustrations .guide-art img, .illustrations .extra-art img { height:clamp(180px,22vw,275px); }
+.illustrations .guide-art a:not(:first-child) img { padding:10px; }
+@media (max-width:700px) {
+  .illustrations .grid.guide-art, .illustrations .grid.extra-art { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .illustrations .guide-art a:last-child, .illustrations .extra-art a:last-child { grid-column:1/-1; }
+  .illustrations .guide-art img, .illustrations .extra-art img { height:52vw; }
+  .illustrations .guide-art a:last-child img, .illustrations .extra-art a:last-child img { height:auto; }
+  .illustrations .extra-art a:first-child { grid-column:1/-1; }
+}
