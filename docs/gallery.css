@@ -120,9 +120,14 @@ b { color: var(--green); margin-right: .32em; font-variant-numeric: tabular-nums
 .illustrations .grid.unit-one { grid-template-columns: 7fr 7fr 12.73fr; }
 .illustrations img { aspect-ratio: 3 / 2; }
 .wide img { aspect-ratio: 2 / 1; }
+#u4-comic { scroll-margin-top: 16px; }
+#u4-comic img { aspect-ratio: 2197 / 2621; height: auto; }
 #unit-4-mascots img, #u4-p07 img { aspect-ratio: 1; padding: 10px; }
 @media (min-width: 701px) {
-  .unit-four { grid-template-columns: 1fr 2fr 2fr 1fr; }
+  .unit-four { grid-template-columns: minmax(0,1fr) minmax(0,2fr) minmax(0,1.9fr); }
+  .unit-four #u4-p07 { grid-column: 1; grid-row: 2; }
+  .unit-four #u4-comic { grid-column: 3; grid-row: 1 / 3; display: flex; flex-direction: column; }
+  .unit-four #u4-comic img { flex: 1; min-height: 0; height: 0; }
 }
 .illustrations .grid.mascots { grid-template-columns: repeat(3,minmax(0,1fr)); }
 .mascots img { padding: 10px; }
