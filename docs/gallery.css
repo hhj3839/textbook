@@ -120,9 +120,9 @@ b { color: var(--green); margin-right: .32em; font-variant-numeric: tabular-nums
 .illustrations .grid.unit-one { grid-template-columns: 7fr 7fr 12.73fr; }
 .illustrations img { aspect-ratio: 3 / 2; }
 .wide img { aspect-ratio: 2 / 1; }
-#unit-4-mascots img { aspect-ratio: 1; padding: 10px; }
+#unit-4-mascots img, #u4-p07 img { aspect-ratio: 1; padding: 10px; }
 @media (min-width: 701px) {
-  .unit-four { grid-template-columns: 1fr 2fr 2fr; }
+  .unit-four { grid-template-columns: 1fr 2fr 2fr 1fr; }
 }
 .illustrations .grid.mascots { grid-template-columns: repeat(3,minmax(0,1fr)); }
 .mascots img { padding: 10px; }
@@ -253,13 +253,24 @@ dialog::backdrop { background: rgb(14 24 21 / 76%); }
 .unit-heading h2 { margin:0; }
 .unit-heading a { color:var(--green); font-size:14px; text-decoration:underline; text-underline-offset:4px; padding:6px 0; }
 .illustrations .grid.guide-art { grid-template-columns: 7fr 10fr 9.73fr; }
-.illustrations .grid.extra-art { grid-template-columns: 1fr 2fr; }
-.illustrations .guide-art img, .illustrations .extra-art img { height:clamp(180px,22vw,275px); }
+.illustrations .guide-art img { height:clamp(180px,22vw,275px); }
 .illustrations .guide-art a:not(:first-child) img { padding:10px; }
 @media (max-width:700px) {
-  .illustrations .grid.guide-art, .illustrations .grid.extra-art { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  .illustrations .guide-art a:last-child, .illustrations .extra-art a:last-child { grid-column:1/-1; }
-  .illustrations .guide-art img, .illustrations .extra-art img { height:52vw; }
-  .illustrations .guide-art a:last-child img, .illustrations .extra-art a:last-child img { height:auto; }
-  .illustrations .extra-art a:first-child { grid-column:1/-1; }
+  .illustrations .grid.guide-art { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .illustrations .guide-art a:last-child { grid-column:1/-1; }
+  .illustrations .guide-art img { height:52vw; }
+  .illustrations .guide-art a:last-child img { height:auto; }
 }
+
+:root {font-family:"JNE Bareun TTF Light","전남교육바른체 TTF Light","Apple SD Gothic Neo","Malgun Gothic",sans-serif;}
+h1,h2 {font-family:"JNE Ttobak TTF Extrabold","전남교육또박체 TTF Extrabold","Apple SD Gothic Neo","Malgun Gothic",sans-serif; font-weight:700;}
+.library {display:flex;align-items:center;justify-content:space-between;gap:10px 22px;flex-wrap:wrap;border-top:1px solid var(--line);padding:17px 0;}
+.library > div {display:flex;flex-wrap:wrap;gap:8px 18px}
+.library a {color:var(--green);font-weight:700;font-size:15px; padding:6px 0;}
+.library a:hover{text-decoration:underline;}
+.library strong{font-size:17px;}
+.library small{margin-left:7px;color:var(--muted);}
+.characters .grid {grid-template-columns: repeat(5, minmax(0,1fr));}
+@media(max-width:760px){.characters .grid {grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:700px){.unit-four img{height:38vw;} .unit-four #unit-4-mascots img,.unit-four #u4-p07 img {aspect-ratio:auto;}}
+@media(max-width:420px){.library a {font-size:14px;} .library > div {gap:6px 14px;}}
