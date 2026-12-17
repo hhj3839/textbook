@@ -5,18 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>단원도입 · 목사고을 우리 나주</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="gallery.css?v=4">
+  <link rel="stylesheet" href="gallery.css?v=844aad61f7">
   <style>
     .binding-link { color: var(--green); font-size: 14px; font-weight: 600; padding: 10px 6px; flex-shrink: 0; }
     .binding-link:hover { text-decoration: underline; }
-    .openings:has(#walk[hidden]) .binding-link { visibility: hidden; }
-    @media (max-width: 760px) {
-      .openings .opening-tools { flex-wrap: wrap; min-width: 0; }
-      .openings .filter { flex: 1 0 100%; }
-      .openings .filter button { padding-inline: 6px; }
-    }
+    .opening-tools { min-width: 0; flex-wrap: wrap; gap: 4px; }
+    .opening-tools h2 { margin: 0 auto 0 0; }
+    @media (max-width: 350px) { .opening-tools h2 { flex-basis: 100%; } }
   </style>
-  <script defer src="viewer.js?v=10"></script>
+  <script defer src="viewer.js?v=b2330f02fd"></script>
 </head>
 <body>
   <header>
@@ -30,12 +27,7 @@
   </header>
   <main class="openings" aria-label="단원도입">
     <div class="opening-tools">
-      <div class="filter" data-param="style" role="group" aria-label="단원 도입 그림 선택">
-        <button aria-pressed="true" data-name="walk" aria-controls="walk">함께 걷는 나주</button>
-        <button aria-pressed="false" data-name="popup" aria-controls="popup">팝업 지도</button>
-        <button aria-pressed="false" data-name="naju" aria-controls="naju">나주교재그림체</button>
-        <button aria-pressed="false" data-name="original" aria-controls="original">기존</button>
-      </div>
+      <h2>함께 걷는 나주</h2>
       <a class="binding-link" href="binding.html">제본 미리보기 →</a>
       <button id="expand-grid" type="button" hidden>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
@@ -49,79 +41,22 @@
         <img src="gallery/thumbs/walk-1.webp?v=be9908e815" alt="1단원 · 함께 걷는 나주 — 지도를 든 아이와 친구가 빛가람대교와 황포돛배, 한전 본사와 나주배박물관을 바라보는 모습">
         <span><b>1단원</b> 우리가 사는 곳</span>
       </a>
-      <a id="walk-unit-2" data-preview="gallery/thumbs/walk-2.webp?v=5dd5c3a60" href="gallery/openings/walk-2.png?v=45f65f4c2">
-        <img src="gallery/thumbs/walk-2.webp?v=5dd5c3a60" alt="2단원 · 함께 걷는 나주 — 금성관과 옛 나주역이 보이는 마당에서 두 아이가 쪽빛으로 물들인 천을 들어 올리는 모습">
+      <a id="walk-unit-2" data-preview="gallery/thumbs/walk-2.webp?v=5dd5c3a60a" href="gallery/openings/walk-2.png?v=45f65f4c2e">
+        <img src="gallery/thumbs/walk-2.webp?v=5dd5c3a60a" alt="2단원 · 함께 걷는 나주 — 금성관과 옛 나주역이 보이는 마당에서 두 아이가 쪽빛으로 물들인 천을 들어 올리는 모습">
         <span><b>2단원</b> 일상에서 만나는 과거</span>
       </a>
       <a id="walk-unit-3" data-preview="gallery/thumbs/walk-3.webp?v=64427ed038" href="gallery/openings/walk-3.png?v=d468938be7">
         <img src="gallery/thumbs/walk-3.webp?v=64427ed038" alt="3단원 · 함께 걷는 나주 — 감나무 광장 왼쪽에서 새 친구에게 꽃을 건네는 아이들과 한옥 대문에서 아기 가족을 맞는 이웃, 오른쪽에서 스마트팜과 무인민원발급기, 스마트폰을 이용하는 주민들">
         <span><b>3단원</b> 사회 변화와 다양한 문화</span>
       </a>
-      <a id="walk-unit-4" data-preview="gallery/thumbs/walk-4.webp?v=e30a5c407" href="gallery/openings/walk-4.png?v=a9f5a34b4">
-        <img src="gallery/thumbs/walk-4.webp?v=e30a5c407" alt="4단원 · 함께 걷는 나주 — 영산강 주변의 옛 전령과 황포돛배, 오늘날의 열차와 버스, 영상 통화를 하는 두 아이">
-        <span><b>4단원</b> 옛날과 오늘날의 생활 모습</span>
-      </a>
-    </section>
-    <section id="popup" class="grid" aria-label="팝업 지도">
-      <a id="unit-1" data-preview="gallery/thumbs/popup-1.webp?v=ee0b43d8b2" href="gallery/openings/popup-1.png?v=f7de09343f">
-        <img src="gallery/thumbs/popup-1.webp?v=ee0b43d8b2" alt="1단원 · 팝업 지도 — 영산강 나루터와 황포돛배, 다리와 길로 이어진 금성관과 병원, 도서관, 소방서">
-        <span><b>1단원</b> 우리가 사는 곳</span>
-      </a>
-      <a id="unit-2" data-preview="gallery/thumbs/popup-2.webp?v=a43ca4d163" href="gallery/openings/popup-2.png?v=63bc5e358d">
-        <img src="gallery/thumbs/popup-2.webp?v=a43ca4d163" alt="2단원 · 팝업 지도 — 쪽염색 공방과 삼색유산놀이 마당을 지나 금성관으로 이어지는 골목">
-        <span><b>2단원</b> 일상에서 만나는 과거</span>
-      </a>
-      <a id="unit-3" data-preview="gallery/thumbs/popup-3.webp?v=27265392e3" href="gallery/openings/popup-3.png?v=cd8ace5736">
-        <img src="gallery/thumbs/popup-3.webp?v=27265392e3" alt="3단원 · 팝업 지도 — 느티나무 아래 모인 이웃과 제기차기를 하는 아이들, 스마트팜과 무인민원발급기">
-        <span><b>3단원</b> 사회 변화와 다양한 문화</span>
-      </a>
-      <a id="unit-4" data-preview="gallery/thumbs/popup-4.webp?v=8521ee052f" href="gallery/openings/popup-4.png?v=f0c6b1a96c">
-        <img src="gallery/thumbs/popup-4.webp?v=8521ee052f" alt="4단원 · 팝업 지도 — 영산강을 사이에 둔 옛날의 편지와 황포돛배, 오늘날의 영상 통화와 버스">
-        <span><b>4단원</b> 옛날과 오늘날의 생활 모습</span>
-      </a>
-    </section>
-    <section id="naju" class="grid" aria-label="나주교재그림체">
-      <a href="gallery/openings/naju-1-v3.jpg?v=289b0daa0">
-        <img loading="lazy" src="gallery/thumbs/naju-1-v3.webp?v=289b0daa0" alt="1단원 · 나주교재그림체 — 바위 위에서 영산강과 우리 고장의 생활 시설을 살펴보는 두 아이">
-        <span><b>1단원</b> 우리가 사는 곳</span>
-      </a>
-      <a href="gallery/openings/naju-2-v2.jpg?v=38f086501">
-        <img loading="lazy" src="gallery/thumbs/naju-2-v2.webp?v=38f086501" alt="2단원 · 나주교재그림체 — 금성관, 옛 나주역, 남고문, 영산포 등대와 황포돛배를 담은 그림 지도">
-        <span><b>2단원</b> 일상에서 만나는 과거</span>
-      </a>
-      <a href="gallery/openings/naju-3.jpg?v=3919fdb4f">
-        <img loading="lazy" src="gallery/thumbs/naju-3.webp?v=3919fdb4f" alt="3단원 · 나주교재그림체 — 아기 가족을 반기는 마을 주민들과 스마트팜, 무인민원발급기, 스마트폰을 이용하는 이웃">
-        <span><b>3단원</b> 사회 변화와 다양한 문화</span>
-      </a>
-      <a href="gallery/openings/naju-4-v2.jpg?v=c25462152">
-        <img loading="lazy" src="gallery/thumbs/naju-4-v2.webp?v=c25462152" alt="4단원 · 나주교재그림체 — 왼쪽의 봉수대와 편지, 말과 가마, 돛배를 오른쪽의 스마트폰, 기차, 버스, 자전거와 비교하는 장면">
-        <span><b>4단원</b> 옛날과 오늘날의 생활 모습</span>
-      </a>
-    </section>
-    <section id="original" class="grid" aria-label="기존">
-      <a href="gallery/openings/original-1.jpg">
-        <img loading="lazy" src="gallery/thumbs/original-1.webp" alt="1단원 · 기존 — 영산강을 따라 펼쳐진 나주의 여러 장소를 바라보는 두 아이">
-        <span><b>1단원</b> 우리가 사는 곳</span>
-      </a>
-      <a href="gallery/openings/original-2.jpg">
-        <img loading="lazy" src="gallery/thumbs/original-2.webp" alt="2단원 · 기존 — 금성관과 옛 나주역, 염색 체험과 삼색유산놀이 등 나주의 역사와 문화">
-        <span><b>2단원</b> 일상에서 만나는 과거</span>
-      </a>
-      <a href="gallery/openings/original-3.jpg">
-        <img loading="lazy" src="gallery/thumbs/original-3.webp" alt="3단원 · 기존 — 아기 가족을 맞이하는 이웃과 스마트팜, 무인민원발급기, 스마트폰을 이용하는 주민들">
-        <span><b>3단원</b> 사회 변화와 다양한 문화</span>
-      </a>
-      <a href="gallery/openings/original-4.jpg">
-        <img loading="lazy" src="gallery/thumbs/original-4.webp" alt="4단원 · 기존 — 왼쪽의 말과 가마, 전령과 오른쪽의 기차, 버스, 자전거, 영상 통화를 비교하는 장면">
+      <a id="walk-unit-4" data-preview="gallery/thumbs/walk-4.webp?v=e30a5c4079" href="gallery/openings/walk-4.png?v=a9f5a34b43">
+        <img src="gallery/thumbs/walk-4.webp?v=e30a5c4079" alt="4단원 · 함께 걷는 나주 — 영산강 주변의 옛 전령과 황포돛배, 오늘날의 열차와 버스, 영상 통화를 하는 두 아이">
         <span><b>4단원</b> 옛날과 오늘날의 생활 모습</span>
       </a>
     </section>
     <details id="pdf">
       <summary>PDF 내려받기</summary>
-      <div><strong>함께 걷는 나주</strong><a download href="gallery/openings/walk-overview.pdf?v=0fa75b6e0d">한눈에 보기</a><a download href="gallery/openings/walk-spreads.pdf?v=2cf5706b67">펼침면</a><a download href="gallery/openings/walk-fold.pdf?v=edc1869ec7">접힘선 표시</a><a download href="gallery/openings/walk-pages.pdf?v=7ee83a5bb5">낱쪽</a><a download href="gallery/openings/walk-binding.pdf?v=138a30a15d">제본 예상 및 가림 범위</a></div>
-      <div><strong>팝업 지도</strong><a download href="gallery/openings/popup-overview.pdf?v=4542048bf1">한눈에 보기</a><a download href="gallery/openings/popup-spreads.pdf?v=2c7306a818">펼침면</a><a download href="gallery/openings/popup-fold.pdf?v=cacba6ad2d">접힘선 표시</a><a download href="gallery/openings/popup-pages.pdf?v=73d98d894e">낱쪽</a></div>
-      <div><strong>나주교재그림체</strong><a download href="gallery/openings/unified-overview.pdf?v=b204e1382">한눈에 보기</a><a download href="gallery/openings/unified-spreads.pdf?v=59d0728cc">펼침면</a><a download href="gallery/openings/unified-fold.pdf?v=145d02c52">접힘선 표시</a><a download href="gallery/openings/unified-pages.pdf?v=227289e64">낱쪽</a></div>
-      <div><strong>기존</strong><a download href="gallery/openings/original-overview.pdf">한눈에 보기</a><a download href="gallery/openings/original-spreads.pdf">펼침면</a><a download href="gallery/openings/original-fold.pdf">접힘선 표시</a><a download href="gallery/openings/original-pages.pdf">낱쪽</a></div>
+      <div><a download href="gallery/openings/walk-overview.pdf?v=0fa75b6e0d">한눈에 보기</a><a download href="gallery/openings/walk-spreads.pdf?v=2cf5706b67">펼침면</a><a download href="gallery/openings/walk-fold.pdf?v=edc1869ec7">접힘선 표시</a><a download href="gallery/openings/walk-pages.pdf?v=7ee83a5bb5">낱쪽</a><a download href="gallery/openings/walk-binding.pdf?v=138a30a15d">제본 예상 및 가림 범위</a></div>
     </details>
   </main>
 </body>
