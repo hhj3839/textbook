@@ -7,20 +7,8 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="gallery.css?v=dd9353adb7">
   <script defer src="viewer.js?v=b2330f02fd"></script>
-  <style>
-    .characters .grid { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px; }
-    .characters .grid img { height:clamp(170px, 25vh, 290px); aspect-ratio:auto; }
-    .characters .downloads { display:flex; align-items:center; flex-wrap:wrap; gap:8px 20px; margin:0 0 14px; }
-    .characters .downloads h2 { margin:0 auto 0 0; font-size:19px; }
-    .downloads a { padding:9px 0; color:var(--green); font-weight:700; text-decoration:underline; text-underline-offset:4px; }
-    @media(max-width:700px){
-      .characters .grid {grid-template-columns: repeat(2,minmax(0,1fr)); gap:16px 12px;}
-      .characters .grid img {height:43vw; padding:4px;}
-      .characters .grid b {display:block;}
-      .characters .downloads {gap:0 14px; font-size:14px;}
-      .characters .downloads h2 {width:100%;}
-    }
-  </style>
+  <link rel="stylesheet" href="characters.css?v=b1b5e93363">
+  <script defer src="characters.js?v=04ff1700ec"></script>
 </head>
 <body>
   <header>
@@ -34,35 +22,318 @@
     </nav>
   </header>
   <main class="characters">
-    <div class="downloads">
-      <h2>본문 마스코트 · 원화 기준 통일본</h2>
-      <a href="gallery/mascots.zip?v=8f2eac2ae5" download="본문 마스코트 6점.zip">본문 6점 받기 (ZIP)</a>
+    <div class="heading">
+      <h2>마스코트 원화 기준 통일본</h2>
+      <div class="downloads">
+        <a href="gallery/mascots-69.zip?v=53d10f73d4" download="마스코트 투명 PNG 69점.zip">전체 69점 받기 (ZIP)</a>
+        <a href="gallery/mascots.zip?v=8f2eac2ae5" download="본문 마스코트 6점.zip">본문 6점 받기 (ZIP)</a>
+      </div>
     </div>
-    <div class="grid">
-      <a id="u1-p16" href="gallery/unit-1/u1-p16-baedori.png?v=06f6250e8f">
-        <img src="gallery/thumbs/u1-p16-baedori.webp?v=3a7b68af82" alt="1단원 16쪽 · 태블릿으로 영상지도를 안내하는 배돌이">
-        <span><b>1단원 16쪽</b> 영상지도를 안내하는 배돌이</span>
-      </a>
-      <a href="gallery/units-3-4/u3-p06-hongdori.png?v=a6770d60c9">
-        <img loading="lazy" src="gallery/thumbs/hongdori-new-22.webp?v=ae9d2a60e7" alt="3단원 6쪽 · 스마트폰을 보여 주며 엄지를 든 홍돌이">
-        <span><b>3단원 6쪽</b> 엄지를 든 홍돌이</span>
-      </a>
-      <a href="gallery/units-3-4/u3-p06-beodeuri.png?v=0fa1010821">
-        <img loading="lazy" src="gallery/thumbs/beodeuri-new-23.webp?v=0fbc6b2b96" alt="3단원 6쪽 · 검지를 들어 주의를 당부하는 버드리">
-        <span><b>3단원 6쪽</b> 검지를 든 버드리</span>
-      </a>
-      <a href="gallery/units-3-4/u3-p06-baedori.png?v=03c40c5c19">
-        <img loading="lazy" src="gallery/thumbs/baedori-new-22.webp?v=1b4e16290a" alt="3단원 6쪽 · 고개를 갸웃하며 질문하는 배돌이">
-        <span><b>3단원 6쪽</b> 질문하는 배돌이</span>
-      </a>
-      <a id="unit-4-mascots" href="gallery/units-3-4/u4-p02-beodeuri.png?v=18199a9913">
-        <img loading="lazy" src="gallery/thumbs/u4-p02-beodeuri.webp?v=3d238f5f48" alt="4단원 2쪽 · 영산대교와 전기 버스 사진을 든 버드리">
-        <span><b>4단원 2쪽</b> 사진을 든 버드리</span>
-      </a>
-      <a id="u4-p07" href="gallery/units-3-4/u4-p07-baedori.png?v=2ac4700a0d">
-        <img loading="lazy" src="gallery/thumbs/u4-p07-baedori.webp?v=8b911a0275" alt="4단원 7쪽 · 친구들의 이야기에 귀 기울이는 배돌이">
-        <span><b>4단원 7쪽</b> 귀 기울이는 배돌이</span>
-      </a>
+    <div class="chooser">
+      <div role="group" aria-label="마스코트 선택">
+        <button value="all" aria-pressed="true">전체<small>69</small></button>
+        <button value="baedori" aria-pressed="false">배돌이<small>24</small></button>
+        <button value="beodeuri" aria-pressed="false">버드리<small>23</small></button>
+        <button value="hongdori" aria-pressed="false">홍돌이<small>22</small></button>
+        <button value="body" aria-pressed="false">본문<small>6</small></button>
+      </div>
+      <input type="search" aria-label="이름, 번호, 동작 검색" placeholder="이름, 번호, 동작 검색">
+      <span role="status">표시한 그림 69점</span>
+    </div>
+    <section data-name="baedori" aria-labelledby="title-baedori">
+      <h3 id="title-baedori">배돌이 <small>24점</small></h3>
+      <div class="grid">
+        <a id="baedori-01" href="gallery/characters/baedori-01.png?v=a94b4df402">
+          <img decoding="async" src="gallery/characters/baedori-01.webp?v=f55d499b45" alt="배돌이 01 · 손 흔들어 인사하기">
+          <span><b>01</b> 손 흔들어 인사하기</span>
+        </a>
+        <a id="baedori-02" href="gallery/characters/baedori-02.png?v=3cf76ed359">
+          <img decoding="async" src="gallery/characters/baedori-02.webp?v=4107d9a7ed" alt="배돌이 02 · 지도 펼쳐 보기">
+          <span><b>02</b> 지도 펼쳐 보기</span>
+        </a>
+        <a id="baedori-03" href="gallery/characters/baedori-03.png?v=30f53914c2">
+          <img decoding="async" src="gallery/characters/baedori-03.webp?v=99676b896f" alt="배돌이 03 · 손가락으로 방향 가리키기">
+          <span><b>03</b> 손가락으로 방향 가리키기</span>
+        </a>
+        <a id="baedori-04" href="gallery/characters/baedori-04.png?v=1efce4af16">
+          <img decoding="async" src="gallery/characters/baedori-04.webp?v=da70c907fc" alt="배돌이 04 · 돋보기로 배 살피기">
+          <span><b>04</b> 돋보기로 배 살피기</span>
+        </a>
+        <a id="baedori-05" href="gallery/characters/baedori-05.png?v=3b558f4d25">
+          <img decoding="async" src="gallery/characters/baedori-05.webp?v=5a5d619e51" alt="배돌이 05 · 수첩에 기록하기">
+          <span><b>05</b> 수첩에 기록하기</span>
+        </a>
+        <a id="baedori-06" href="gallery/characters/baedori-06.png?v=23a61c79b5">
+          <img decoding="async" src="gallery/characters/baedori-06.webp?v=f38a997f51" alt="배돌이 06 · 마이크로 인터뷰하기">
+          <span><b>06</b> 마이크로 인터뷰하기</span>
+        </a>
+        <a id="baedori-07" href="gallery/characters/baedori-07.png?v=3ddd67ce0c">
+          <img decoding="async" src="gallery/characters/baedori-07.webp?v=669132ce68" alt="배돌이 07 · 뒤돌아 걸어가기">
+          <span><b>07</b> 뒤돌아 걸어가기</span>
+        </a>
+        <a id="baedori-08" href="gallery/characters/baedori-08.png?v=bbd76a3dda">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-08.webp?v=ae92812146" alt="배돌이 08 · 소리에 귀 기울이기">
+          <span><b>08</b> 소리에 귀 기울이기</span>
+        </a>
+        <a id="baedori-09" href="gallery/characters/baedori-09.png?v=57e7e198f6">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-09.webp?v=6f4a408d2d" alt="배돌이 09 · 손을 들어 질문하기">
+          <span><b>09</b> 손을 들어 질문하기</span>
+        </a>
+        <a id="baedori-10" href="gallery/characters/baedori-10.png?v=b28807102a">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-10.webp?v=9a6f2682df" alt="배돌이 10 · 나주 배 소개하기">
+          <span><b>10</b> 나주 배 소개하기</span>
+        </a>
+        <a id="baedori-11" href="gallery/characters/baedori-11.png?v=ae4792e8d9">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-11.webp?v=6db73a25ae" alt="배돌이 11 · 배꽃 가루받이">
+          <span><b>11</b> 배꽃 가루받이</span>
+        </a>
+        <a id="baedori-12" href="gallery/characters/baedori-12.png?v=64e33e8122">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-12.webp?v=9f3b2b96ff" alt="배돌이 12 · 배 봉지 씌우기">
+          <span><b>12</b> 배 봉지 씌우기</span>
+        </a>
+        <a id="baedori-13" href="gallery/characters/baedori-13.png?v=f05e9e5d6e">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-13.webp?v=88a80514a9" alt="배돌이 13 · 배 수확하기">
+          <span><b>13</b> 배 수확하기</span>
+        </a>
+        <a id="baedori-14" href="gallery/characters/baedori-14.png?v=b738c34b8e">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-14.webp?v=5cc9e4074a" alt="배돌이 14 · 배 무게 비교하기">
+          <span><b>14</b> 배 무게 비교하기</span>
+        </a>
+        <a id="baedori-15" href="gallery/characters/baedori-15.png?v=aa22017ca0">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-15.webp?v=3ccad47fc9" alt="배돌이 15 · 모내기">
+          <span><b>15</b> 모내기</span>
+        </a>
+        <a id="baedori-16" href="gallery/characters/baedori-16.png?v=e32012e70a">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-16.webp?v=5e87e51a51" alt="배돌이 16 · 벼 이삭 살피기">
+          <span><b>16</b> 벼 이삭 살피기</span>
+        </a>
+        <a id="baedori-17" href="gallery/characters/baedori-17.png?v=024dbe1b25">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-17.webp?v=eb09104712" alt="배돌이 17 · 새끼줄 꼬기">
+          <span><b>17</b> 새끼줄 꼬기</span>
+        </a>
+        <a id="baedori-18" href="gallery/characters/baedori-18.png?v=f2d3e06337">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-18.webp?v=0663631009" alt="배돌이 18 · 마을 소리 듣기">
+          <span><b>18</b> 마을 소리 듣기</span>
+        </a>
+        <a id="baedori-19" href="gallery/characters/baedori-19.png?v=2fa0b08046">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-19.webp?v=dd9db4baed" alt="배돌이 19 · 옛길과 지금 길 비교하기">
+          <span><b>19</b> 옛길과 지금 길 비교하기</span>
+        </a>
+        <a id="baedori-20" href="gallery/characters/baedori-20.png?v=015a02ef83">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-20.webp?v=8cd9f17c74" alt="배돌이 20 · 마을 지도에 집 놓기">
+          <span><b>20</b> 마을 지도에 집 놓기</span>
+        </a>
+        <a id="baedori-21" href="gallery/characters/baedori-21.png?v=81b9758efe">
+          <img loading="lazy" decoding="async" src="gallery/characters/baedori-21.webp?v=404d7b17f3" alt="배돌이 21 · 알림판에 장소 사진 붙이기">
+          <span><b>21</b> 알림판에 장소 사진 붙이기</span>
+        </a>
+        <a id="baedori-22" href="gallery/units-3-4/u3-p06-baedori.png?v=03c40c5c19" data-body>
+          <img loading="lazy" decoding="async" src="gallery/thumbs/baedori-new-22.webp?v=1b4e16290a" alt="배돌이 22 · 고개를 갸웃하며 질문하기 · 본문 3단원 6쪽">
+          <span><b>22</b> 고개를 갸웃하며 질문하기</span><small>3단원 6쪽</small>
+        </a>
+        <a id="u1-p16" href="gallery/unit-1/u1-p16-baedori.png?v=06f6250e8f" data-body>
+          <img loading="lazy" decoding="async" src="gallery/thumbs/u1-p16-baedori.webp?v=3a7b68af82" alt="배돌이 23 · 태블릿으로 영상지도 안내하기 · 본문 1단원 16쪽">
+          <span><b>23</b> 태블릿으로 영상지도 안내하기</span><small>1단원 16쪽</small>
+        </a>
+        <a id="u4-p07" href="gallery/units-3-4/u4-p07-baedori.png?v=2ac4700a0d" data-body>
+          <img loading="lazy" decoding="async" src="gallery/thumbs/u4-p07-baedori.webp?v=8b911a0275" alt="배돌이 24 · 친구들 이야기에 귀 기울이기 · 본문 4단원 7쪽">
+          <span><b>24</b> 친구들 이야기에 귀 기울이기</span><small>4단원 7쪽</small>
+        </a>
+      </div>
+    </section>
+    <section data-name="beodeuri" aria-labelledby="title-beodeuri">
+      <h3 id="title-beodeuri">버드리 <small>23점</small></h3>
+      <div class="grid">
+        <a id="beodeuri-01" href="gallery/characters/beodeuri-01.png?v=67a76d9357">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-01.webp?v=dde6d5f98a" alt="버드리 01 · 두 손 모아 인사하기">
+          <span><b>01</b> 두 손 모아 인사하기</span>
+        </a>
+        <a id="beodeuri-02" href="gallery/characters/beodeuri-02.png?v=f7436fe1af">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-02.webp?v=d4186c4507" alt="버드리 02 · 옛지도 설명하기">
+          <span><b>02</b> 옛지도 설명하기</span>
+        </a>
+        <a id="beodeuri-03" href="gallery/characters/beodeuri-03.png?v=b150d9cba4">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-03.webp?v=fb2541012c" alt="버드리 03 · 손바닥을 펴서 소개하기">
+          <span><b>03</b> 손바닥을 펴서 소개하기</span>
+        </a>
+        <a id="beodeuri-04" href="gallery/characters/beodeuri-04.png?v=a40ce3b320">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-04.webp?v=add522068d" alt="버드리 04 · 책 읽기">
+          <span><b>04</b> 책 읽기</span>
+        </a>
+        <a id="beodeuri-05" href="gallery/characters/beodeuri-05.png?v=348ba90da7">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-05.webp?v=980ac5208f" alt="버드리 05 · 돋보기로 청자 살피기">
+          <span><b>05</b> 돋보기로 청자 살피기</span>
+        </a>
+        <a id="beodeuri-06" href="gallery/characters/beodeuri-06.png?v=b4e36efb03">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-06.webp?v=a702a1ef9d" alt="버드리 06 · 멀리 있는 한옥 바라보기">
+          <span><b>06</b> 멀리 있는 한옥 바라보기</span>
+        </a>
+        <a id="beodeuri-07" href="gallery/characters/beodeuri-07.png?v=d4fb616218">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-07.webp?v=6123662d0b" alt="버드리 07 · 어르신 이야기 듣기">
+          <span><b>07</b> 어르신 이야기 듣기</span>
+        </a>
+        <a id="beodeuri-08" href="gallery/characters/beodeuri-08.png?v=500a59b43c">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-08.webp?v=e9c9fb4394" alt="버드리 08 · 붓으로 글씨 쓰기">
+          <span><b>08</b> 붓으로 글씨 쓰기</span>
+        </a>
+        <a id="beodeuri-09" href="gallery/characters/beodeuri-09.png?v=6c7a8dcf28">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-09.webp?v=ec06e8ea6c" alt="버드리 09 · 좋은 생각 떠올리기">
+          <span><b>09</b> 좋은 생각 떠올리기</span>
+        </a>
+        <a id="beodeuri-10" href="gallery/characters/beodeuri-10.png?v=40c28f6513">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-10.webp?v=230c62143c" alt="버드리 10 · 전통 무늬 천 펼치기">
+          <span><b>10</b> 전통 무늬 천 펼치기</span>
+        </a>
+        <a id="beodeuri-11" href="gallery/characters/beodeuri-11.png?v=004cc309aa">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-11.webp?v=7147aa56aa" alt="버드리 11 · 기와 올리기">
+          <span><b>11</b> 기와 올리기</span>
+        </a>
+        <a id="beodeuri-12" href="gallery/characters/beodeuri-12.png?v=e9102608af">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-12.webp?v=151858a8d9" alt="버드리 12 · 단청 무늬 찍기">
+          <span><b>12</b> 단청 무늬 찍기</span>
+        </a>
+        <a id="beodeuri-13" href="gallery/characters/beodeuri-13.png?v=6bcc5fa9c7">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-13.webp?v=f8d1677331" alt="버드리 13 · 문화유산 탁본하기">
+          <span><b>13</b> 문화유산 탁본하기</span>
+        </a>
+        <a id="beodeuri-14" href="gallery/characters/beodeuri-14.png?v=afcea8a869">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-14.webp?v=60c52d9e38" alt="버드리 14 · 쪽염색 천 풀기">
+          <span><b>14</b> 쪽염색 천 풀기</span>
+        </a>
+        <a id="beodeuri-15" href="gallery/characters/beodeuri-15.png?v=481ce62a3e">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-15.webp?v=adca7d9168" alt="버드리 15 · 나주 소반 차리기">
+          <span><b>15</b> 나주 소반 차리기</span>
+        </a>
+        <a id="beodeuri-16" href="gallery/characters/beodeuri-16.png?v=584c5170c1">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-16.webp?v=9bce4c2aac" alt="버드리 16 · 옹기 빚기">
+          <span><b>16</b> 옹기 빚기</span>
+        </a>
+        <a id="beodeuri-17" href="gallery/characters/beodeuri-17.png?v=4f08139249">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-17.webp?v=f25582893f" alt="버드리 17 · 고분 모형 쌓기">
+          <span><b>17</b> 고분 모형 쌓기</span>
+        </a>
+        <a id="beodeuri-18" href="gallery/characters/beodeuri-18.png?v=f6229364a1">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-18.webp?v=19e5b44600" alt="버드리 18 · 금동관 장식 맞추기">
+          <span><b>18</b> 금동관 장식 맞추기</span>
+        </a>
+        <a id="beodeuri-19" href="gallery/characters/beodeuri-19.png?v=e1164a3646">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-19.webp?v=b85f3c58e5" alt="버드리 19 · 옛 문서 펼치기">
+          <span><b>19</b> 옛 문서 펼치기</span>
+        </a>
+        <a id="beodeuri-20" href="gallery/characters/beodeuri-20.png?v=183a36d941">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-20.webp?v=f66573c15c" alt="버드리 20 · 금성관 모형 안내하기">
+          <span><b>20</b> 금성관 모형 안내하기</span>
+        </a>
+        <a id="beodeuri-21" href="gallery/characters/beodeuri-21.png?v=3871dc9786">
+          <img loading="lazy" decoding="async" src="gallery/characters/beodeuri-21.webp?v=4a546a84a1" alt="버드리 21 · 배돌이와 다시 들노래 부르기">
+          <span><b>21</b> 배돌이와 다시 들노래 부르기</span>
+        </a>
+        <a id="unit-4-mascots" href="gallery/units-3-4/u4-p02-beodeuri.png?v=18199a9913" data-body>
+          <img loading="lazy" decoding="async" src="gallery/thumbs/u4-p02-beodeuri.webp?v=3d238f5f48" alt="버드리 22 · 영산대교와 전기 버스 사진 들기 · 본문 4단원 2쪽">
+          <span><b>22</b> 영산대교와 전기 버스 사진 들기</span><small>4단원 2쪽</small>
+        </a>
+        <a id="beodeuri-23" href="gallery/units-3-4/u3-p06-beodeuri.png?v=0fa1010821" data-body>
+          <img loading="lazy" decoding="async" src="gallery/thumbs/beodeuri-new-23.webp?v=0fbc6b2b96" alt="버드리 23 · 검지를 들어 주의 당부하기 · 본문 3단원 6쪽">
+          <span><b>23</b> 검지를 들어 주의 당부하기</span><small>3단원 6쪽</small>
+        </a>
+      </div>
+    </section>
+    <section data-name="hongdori" aria-labelledby="title-hongdori">
+      <h3 id="title-hongdori">홍돌이 <small>22점</small></h3>
+      <div class="grid">
+        <a id="hongdori-01" href="gallery/characters/hongdori-01.png?v=46adf59f37">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-01.webp?v=bc0ff56097" alt="홍돌이 01 · 윙크하며 브이 하기">
+          <span><b>01</b> 윙크하며 브이 하기</span>
+        </a>
+        <a id="hongdori-02" href="gallery/characters/hongdori-02.png?v=d6446fe2c5">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-02.webp?v=ab6502576c" alt="홍돌이 02 · 쌍안경으로 관찰하기">
+          <span><b>02</b> 쌍안경으로 관찰하기</span>
+        </a>
+        <a id="hongdori-03" href="gallery/characters/hongdori-03.png?v=2cfcf00de0">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-03.webp?v=9bc02db36d" alt="홍돌이 03 · 옛 사진 살펴보기">
+          <span><b>03</b> 옛 사진 살펴보기</span>
+        </a>
+        <a id="hongdori-04" href="gallery/characters/hongdori-04.png?v=f184cf1898">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-04.webp?v=4b4e8cc22f" alt="홍돌이 04 · 옛날과 오늘날 사진 비교하기">
+          <span><b>04</b> 옛날과 오늘날 사진 비교하기</span>
+        </a>
+        <a id="hongdori-05" href="gallery/characters/hongdori-05.png?v=b05813b5c3">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-05.webp?v=70fcbe9feb" alt="홍돌이 05 · 지느러미로 방향 가리키기">
+          <span><b>05</b> 지느러미로 방향 가리키기</span>
+        </a>
+        <a id="hongdori-06" href="gallery/characters/hongdori-06.png?v=72420af928">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-06.webp?v=66aaf699a4" alt="홍돌이 06 · 돋보기로 관찰하기">
+          <span><b>06</b> 돋보기로 관찰하기</span>
+        </a>
+        <a id="hongdori-07" href="gallery/characters/hongdori-07.png?v=8c2daab6ce">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-07.webp?v=2dc63c229d" alt="홍돌이 07 · 생각에 잠기기">
+          <span><b>07</b> 생각에 잠기기</span>
+        </a>
+        <a id="hongdori-08" href="gallery/characters/hongdori-08.png?v=0971864cfe">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-08.webp?v=25fd74334f" alt="홍돌이 08 · 깜짝 놀라기">
+          <span><b>08</b> 깜짝 놀라기</span>
+        </a>
+        <a id="hongdori-09" href="gallery/characters/hongdori-09.png?v=de6754c805">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-09.webp?v=54bd32f32f" alt="홍돌이 09 · 버스 소개하기">
+          <span><b>09</b> 버스 소개하기</span>
+        </a>
+        <a id="hongdori-10" href="gallery/characters/hongdori-10.png?v=c8dd5a067c">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-10.webp?v=5358448333" alt="홍돌이 10 · 눈을 감고 웃기">
+          <span><b>10</b> 눈을 감고 웃기</span>
+        </a>
+        <a id="hongdori-11" href="gallery/characters/hongdori-11.png?v=15959548d6">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-11.webp?v=c45e8296f7" alt="홍돌이 11 · 나뭇잎 띄우기">
+          <span><b>11</b> 나뭇잎 띄우기</span>
+        </a>
+        <a id="hongdori-12" href="gallery/characters/hongdori-12.png?v=ea86377f10">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-12.webp?v=2501686aba" alt="홍돌이 12 · 강물 높이 재기">
+          <span><b>12</b> 강물 높이 재기</span>
+        </a>
+        <a id="hongdori-13" href="gallery/characters/hongdori-13.png?v=2f70161627">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-13.webp?v=0df85d19bd" alt="홍돌이 13 · 모래판 물길 만들기">
+          <span><b>13</b> 모래판 물길 만들기</span>
+        </a>
+        <a id="hongdori-14" href="gallery/characters/hongdori-14.png?v=4181603165">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-14.webp?v=ddb351c5e1" alt="홍돌이 14 · 강줄기 합치기">
+          <span><b>14</b> 강줄기 합치기</span>
+        </a>
+        <a id="hongdori-15" href="gallery/characters/hongdori-15.png?v=5c44084a40">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-15.webp?v=512306db25" alt="홍돌이 15 · 황포돛 올리기">
+          <span><b>15</b> 황포돛 올리기</span>
+        </a>
+        <a id="hongdori-16" href="gallery/characters/hongdori-16.png?v=47cbf97d6a">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-16.webp?v=53199f607c" alt="홍돌이 16 · 나루에 배 매기">
+          <span><b>16</b> 나루에 배 매기</span>
+        </a>
+        <a id="hongdori-17" href="gallery/characters/hongdori-17.png?v=438a4838a8">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-17.webp?v=a825a9fe04" alt="홍돌이 17 · 강바람 살피기">
+          <span><b>17</b> 강바람 살피기</span>
+        </a>
+        <a id="hongdori-18" href="gallery/characters/hongdori-18.png?v=637607b530">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-18.webp?v=77194a8c73" alt="홍돌이 18 · 강새 발자국 관찰하기">
+          <span><b>18</b> 강새 발자국 관찰하기</span>
+        </a>
+        <a id="hongdori-19" href="gallery/characters/hongdori-19.png?v=04e7967856">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-19.webp?v=66c84cc47b" alt="홍돌이 19 · 나루터 짐 나르기">
+          <span><b>19</b> 나루터 짐 나르기</span>
+        </a>
+        <a id="hongdori-20" href="gallery/characters/hongdori-20.png?v=94dd318ca1">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-20.webp?v=ab72be745e" alt="홍돌이 20 · 강가 정리하기">
+          <span><b>20</b> 강가 정리하기</span>
+        </a>
+        <a id="hongdori-21" href="gallery/characters/hongdori-21.png?v=90ac497fb1">
+          <img loading="lazy" decoding="async" src="gallery/characters/hongdori-21.webp?v=ae19ff90f8" alt="홍돌이 21 · 배돌이와 영상 통화로 위치 확인하기">
+          <span><b>21</b> 배돌이와 영상 통화로 위치 확인하기</span>
+        </a>
+        <a id="hongdori-22" href="gallery/units-3-4/u3-p06-hongdori.png?v=a6770d60c9" data-body>
+          <img loading="lazy" decoding="async" src="gallery/thumbs/hongdori-new-22.webp?v=ae9d2a60e7" alt="홍돌이 22 · 스마트폰을 보여 주며 엄지 들기 · 본문 3단원 6쪽">
+          <span><b>22</b> 스마트폰을 보여 주며 엄지 들기</span><small>3단원 6쪽</small>
+        </a>
+      </div>
+    </section>
+    <div class="empty" hidden>
+      <p>조건에 맞는 그림이 없습니다.</p>
+      <button>전체 69점 보기</button>
     </div>
     <aside class="library" aria-label="전체 삽화 목록">
       <div><strong>사진 삽화 목록</strong><small>표지 3 · 단원 도입 4 · 본문 26</small></div>
