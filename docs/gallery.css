@@ -257,11 +257,11 @@ dialog::backdrop { background: rgb(14 24 21 / 76%); }
 }
 .unit-heading h2 { margin:0; }
 .unit-heading a { color:var(--green); font-size:14px; text-decoration:underline; text-underline-offset:4px; padding:6px 0; }
-.illustrations .grid.guide-art { grid-template-columns: 7fr 10fr 9.73fr; }
+.illustrations .grid.guide-art { grid-template-columns: 7fr 19.73fr; }
 .illustrations .guide-art img { height:clamp(180px,22vw,275px); }
 .illustrations .guide-art a:not(:first-child) img { padding:10px; }
 @media (max-width:700px) {
-  .illustrations .grid.guide-art { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .illustrations .grid.guide-art { grid-template-columns:minmax(0,1fr); }
   .illustrations .guide-art a:last-child { grid-column:1/-1; }
   .illustrations .guide-art img { height:52vw; }
   .illustrations .guide-art a:last-child img { height:auto; }
