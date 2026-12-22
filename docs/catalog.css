@@ -65,7 +65,7 @@
   .links { margin-left:auto; gap:10px; }
 }
 .catalog li:target { background:#edf7f1; box-shadow:inset 3px 0 var(--green); scroll-margin:16px; }
-.catalog li[data-kind="부분 파일"] small, .catalog li[data-kind="별도 자료"] small { color:var(--green); font-weight:600; }
+.catalog li[data-kind="별도 자료"] small { color:var(--green); font-weight:600; }
 @media (max-width:370px) {
   .tools button { padding:0 3px; font-size:13px; }
   .catalog li { column-gap:7px; }
