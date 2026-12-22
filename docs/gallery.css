@@ -3,7 +3,7 @@
   --green: #13674f;
   --muted: #586761;
   --line: #dfe6e1;
-  font: 16px/1.5 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font: 16px/1.5 "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   color: var(--ink);
   background: #fff;
   word-break: keep-all;
@@ -267,8 +267,7 @@ dialog::backdrop { background: rgb(14 24 21 / 76%); }
   .illustrations .guide-art a:last-child img { height:auto; }
 }
 
-:root {font-family:"JNE Bareun TTF Light","전남교육바른체 TTF Light","Apple SD Gothic Neo","Malgun Gothic",sans-serif;}
-h1,h2 {font-family:"JNE Ttobak TTF Extrabold","전남교육또박체 TTF Extrabold","Apple SD Gothic Neo","Malgun Gothic",sans-serif; font-weight:700;}
+h1, h2 { font-family: "Daum_SemiBold", "Daum SemiBold", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight: 700; }
 .library {display:flex;align-items:center;justify-content:space-between;gap:10px 22px;flex-wrap:wrap;border-top:1px solid var(--line);padding:17px 0;}
 .library > div {display:flex;flex-wrap:wrap;gap:8px 18px}
 .library a {color:var(--green);font-weight:700;font-size:15px; padding:6px 0;}
