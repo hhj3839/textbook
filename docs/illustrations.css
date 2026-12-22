@@ -1,0 +1,72 @@
+.illustrations { --gap:clamp(16px,2vw,28px); }
+.illustrations .filter { border-bottom:1px solid var(--line); padding-bottom:16px; }
+.illustrations .filter button { letter-spacing:-.02em; }
+.illustrations .filter button[aria-pressed=true] { color:#fff; background:var(--green); }
+.illustrations .filter a { margin-left:auto; color:var(--green); font-size:15px; font-weight:700; }
+.illustrations .filter a:hover, .illustrations .library a:hover { text-decoration:underline; }
+.illustrations section { scroll-margin-top:16px; margin-bottom:40px; }
+.illustrations section:not([hidden]) ~ section { border-top:1px solid var(--line); padding-top:24px; }
+.illustrations h2 { font-size:clamp(18px,1.8vw,23px); margin:0 0 18px; }
+.illustrations h2 small { font-size:14px; font-weight:500; letter-spacing:0; color:var(--muted); margin-left:10px; }
+.illustrations .grid.plates {
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:24px var(--gap);
+  margin:0 0 24px;
+}
+.plates a { min-width:0; scroll-margin-top:16px; }
+.plates a:target img { outline:2px solid var(--green); outline-offset:3px; }
+.plates .spread { grid-column:span 2; }
+.plates a img { background:#f6f8f6; border-radius:5px; }
+.plates a .caption { display:flex; align-items:baseline; flex-wrap:wrap; gap:3px 8px; font-size:16px; font-weight:600; line-height:1.45; }
+.caption b { margin:0; font-size:14px; }
+.caption small { color:var(--muted); font-weight:400; font-size:13px; white-space:nowrap; }
+.plates .caption em { font-weight:500; font-style:normal; font-size:13px; color:#88511c; }
+.plates .opening img { aspect-ratio:14/9; }
+.plates .portrait img { aspect-ratio:7/9; }
+.plates .square img { aspect-ratio:1; }
+.plates .landscape img { aspect-ratio:3/2; }
+.plates #unit-4-mascots img { aspect-ratio:7/9; }
+.plates .panorama img { aspect-ratio:2022/778; }
+.plates .qr img { padding:12px; background:white; box-shadow:inset 0 0 0 1px var(--line); }
+.plates .guide img { padding:8px; }
+.illustrations .grid.triple { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.illustrations .grid.triple img { aspect-ratio:1.55; }
+@media (min-width:961px) {
+  .plates .portrait img, .plates .landscape.tall img { aspect-ratio:auto; height:calc((min(92vw, 1180px) - var(--gap)) * 9 / 28); }
+  .plates .square img { height:calc((min(92vw, 1180px) - var(--gap) * 3) / 4); }
+  .illustrations .grid.activities { grid-template-columns:1fr 1.9fr 1fr 1.3fr; }
+  .activities .square img, .activities .guide img { height:clamp(200px,19vw,250px); }
+  .plates .lead { grid-row:span 2; }
+  .plates .lead img { height:calc(100% - 36px); aspect-ratio:auto; }
+  .illustrations .grid.ending { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .ending #u4-comic { grid-column:2; grid-row:1 / span 3; display:flex; flex-direction:column; }
+  .ending #u4-comic img { flex:1; height:0; min-height:0; }
+  .ending #u4-p07 img { height:220px; }
+  .ending .communication img { aspect-ratio:2/1; }
+}
+@media (max-width:960px) {
+  .illustrations .grid.plates { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .illustrations .filter button { padding-inline:12px; }
+  .plates .guide img { aspect-ratio:1; }
+  .activities #naju-blank-map { grid-column:auto; }
+  .plates .portrait img, .plates .landscape.tall img { aspect-ratio:7/9; }
+  .plates .panorama { grid-column:1/-1; }
+  .illustrations .grid.triple { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .ending a { grid-column:1/-1; }
+  .ending .communication img { aspect-ratio:2/1; }
+  .ending #u4-p07 img { height:200px; }
+}
+@media (max-width:700px) {
+  .illustrations .filter { gap:2px; margin-bottom:18px; padding-bottom:12px; }
+  .illustrations .filter a { display:none; }
+  .illustrations .filter button { padding-inline:2px; font-size:14px; }
+  .illustrations .grid.plates { gap:20px 14px; margin-bottom:20px; }
+  .plates a .caption { font-size:14px; gap:2px 5px; }
+  .caption b, .caption small, .plates .caption em { font-size:12px; }
+  .plates:not(.triple) a:not(.spread) small { flex-basis:100%; }
+  .illustrations h2 small { font-size:13px; margin-left:6px; }
+  .illustrations .grid.triple img { aspect-ratio:1/1; }
+  .triple .caption { display:block; }
+  .triple .caption b, .triple .caption small { display:block; }
+  .illustrations section { margin-bottom:28px; }
+}

@@ -8,7 +8,7 @@ if (filter) {
     for (const button of filters) {
       button.setAttribute('aria-pressed', String(button.dataset.name === name));
     }
-    for (const group of groups) group.hidden = group.id !== name;
+    for (const group of groups) group.hidden = name !== 'all' && group.id !== name;
   }
   const selected = [...filters].find(button => button.dataset.name === url.searchParams.get(param));
   selectGroup((selected || filters[0]).dataset.name);
