@@ -4,13 +4,11 @@
 .intro p span { color:var(--green); font-weight:700; margin-right:10px; }
 .intro p, .note { color:var(--muted); font-size:15px; margin:4px 0; }
 .files a { border:1px solid var(--green); border-radius:6px; padding:10px 16px; font-weight:700; color:var(--green); }
-.files a:last-child, .tools [aria-pressed=true] { background:var(--green); color:white; }
+.files a:last-child { background:var(--green); color:white; }
 .files a:hover { text-decoration:underline; text-underline-offset:4px; }
 .tools { margin:24px 0 14px; gap:10px; }
-.tools div { display:flex; gap:2px; }
-.tools button, .tools select, .tools input { border-radius:6px; color:inherit; font:inherit; background:white; min-height:44px; }
-.tools button { padding:0 12px; font-weight:700; }
-.tools button:hover:not([aria-pressed=true]), li:hover { background:#f2f8f5; }
+.tools select, .tools input { border-radius:6px; color:inherit; font:inherit; background:white; min-height:44px; }
+.catalog li:hover { background:#f2f8f5; }
 .tools select, .tools input { padding:8px 12px; border:1px solid #adbfba; min-width:0; }
 .tools input { width:clamp(195px,24vw,320px); margin-left:auto; }
 .tools output { color:var(--green); min-width:3em; text-align:right; font-weight:700; }
@@ -28,7 +26,6 @@
 .links a, .empty button { font-weight:700; color:var(--green); font-size:15px; text-decoration:underline; text-underline-offset:4px; padding:10px 0; }
 .empty { text-align:center; padding:36px 0; }
 @media(max-width:1000px) {
-  .tools div { width:100%; }
   .tools input { flex:1; }
   .legend { display:none; }
   .catalog ol { border-top:2px solid var(--green); }
@@ -41,8 +38,6 @@
 }
 @media(max-width:540px) {
   .tools { gap:8px; margin-top:16px; }
-  .tools div { justify-content:space-between; }
-  .tools button { padding:0 5px; font-size:14px; }
   .tools select,.tools input { padding:6px; }
   .tools output { min-width:2.4em; font-size:14px; }
   .tools input { flex:1 1 70%; }
@@ -65,9 +60,7 @@
   .links { margin-left:auto; gap:10px; }
 }
 .catalog li:target { background:#edf7f1; box-shadow:inset 3px 0 var(--green); scroll-margin:16px; }
-.catalog li[data-kind="별도 자료"] small { color:var(--green); font-weight:600; }
 @media (max-width:370px) {
-  .tools button { padding:0 3px; font-size:13px; }
   .catalog li { column-gap:7px; }
   .links { gap:7px; }
   .place,.ref,.links a { font-size:13px; }
