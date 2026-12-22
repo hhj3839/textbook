@@ -6,8 +6,8 @@
   <title>사진 삽화 목록 · 목사고을 우리 나주</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="gallery.css?v=f3e4fa7c6c">
-  <script defer src="viewer.js?v=b2330f02fd"></script>
-  <link rel="stylesheet" href="catalog.css?v=1b13483d24">
+  <script defer src="viewer.js?v=461b131b89"></script>
+  <link rel="stylesheet" href="catalog.css?v=a3a54e157d">
 </head>
 <body>
   <header>
@@ -24,367 +24,413 @@
     <div class="intro">
       <div>
         <h2>사진 삽화 목록</h2>
-        <p>표지 3종 · 단원 도입 4점 · 본문 25점</p>
+        <p><span>1~4단원 파일 37개</span> 원고 수록 34건 · 부분 파일 2개 · 별도 자료 1개</p>
       </div>
       <div class="files">
-
-        <a href="gallery/print.pdf?v=fb1dd2981e">한눈에 보기 (PDF 8쪽)</a>
+        <a href="gallery/print.pdf?v=65a649c339">한눈에 보기 (PDF 8쪽)</a>
       </div>
     </div>
     <div class="tools">
-      <div role="group" aria-label="종류">
-        <button aria-pressed="true">전체</button>
-        <button aria-pressed="false">표지</button>
-        <button aria-pressed="false">단원 도입</button>
-        <button aria-pressed="false">본문</button>
+      <div role="group" aria-label="수록 구분">
+        <button aria-pressed="true" value="">전체</button>
+        <button aria-pressed="false" value="원고 수록">원고 수록</button>
+        <button aria-pressed="false" value="부분 파일">부분 파일</button>
+        <button aria-pressed="false" value="별도 자료">별도 자료</button>
       </div>
-      <select aria-label="단원 선택">
+      <select id="unit" aria-label="단원 선택">
         <option value="">모든 단원</option>
         <option>1단원</option><option>2단원</option><option>3단원</option><option>4단원</option>
       </select>
-      <input type="search" placeholder="삽화 번호, 제목, 쪽수 검색" aria-label="삽화 번호, 제목, 쪽수 검색">
-      <output aria-live="polite">32점</output>
+      <select id="type" aria-label="종류 선택">
+        <option value="">모든 종류</option>
+        <option>단원 도입</option><option>본문</option><option>사진</option><option>별도 자료</option>
+      </select>
+      <input type="search" placeholder="번호, 제목, 쪽수 검색" aria-label="사진·삽화 번호, 제목, 쪽수 검색">
+      <output aria-live="polite">37개</output>
     </div>
     <div class="legend" aria-hidden="true"><span>순</span><span>미리보기</span><span>제목</span><span>관련 번호</span><span>수록 위치</span><span>파일</span></div>
     <ol>
-      <li id="art-23" data-id="23" data-kind="표지" data-unit="" data-key="교재 표지 목사고을의 창 표지  목사고을의 창  11번 목사고을의 창">
+      <li id="art-21" data-ref="삽화-21" data-kind="원고 수록" data-type="단원 도입" data-unit="1단원" data-pages="8 9" data-key="01 단원 도입 - 우리가 사는 곳.png 1단원 도입 지도를 보며 영산강을 살피는 두 아이 단원 도입 1단원 우리가 사는 곳 함께 걷는 나주 1단원 · 함께 걷는 나주 원고 수록">
         <span class="seq">1</span>
-        <div class="grid"><a href="gallery/naju-window/front-11.png?v=6edebff9ce" data-spread="gallery/naju-window/spread-11.png?v=77e42af549" data-back="gallery/naju-window/back-11.png?v=a7639bff91">
-          <img loading="lazy" src="gallery/thumbs/front-11.webp?v=ca71bf59a7" alt="11번 표지 · 목사고을의 창">
-          <span>목사고을의 창</span>
+        <div class="grid"><a href="gallery/catalog/art-21.png?v=2cc8157ddf" data-preview="gallery/catalog/art-21.webp?v=70ed8752c6" data-filename="01 단원 도입 - 우리가 사는 곳.png">
+          <img loading="lazy" src="gallery/catalog/art-21-sm.webp?v=9a3cacaf61" alt="1단원 도입 · 8~9쪽 · 우리가 사는 곳 · 단원 도입">
+          <span>우리가 사는 곳<small>단원 도입</small></span>
         </a></div>
-        <b class="ref">삽화-23</b><span class="place">11번 표지</span>
-        <div class="links"><a download="11번 목사고을의 창 - 펼침.png" href="gallery/naju-window/spread-11.png?v=77e42af549">PNG</a><a href="gallery/naju-window/spread-11.pdf?v=88a80b027a">PDF</a></div>
+        <b class="ref">삽화-21</b><span class="place">1단원 도입 · 8~9쪽</span>
+        <div class="links"><a download="01 단원 도입 - 우리가 사는 곳.png" href="gallery/catalog/art-21.png?v=2cc8157ddf" aria-label="우리가 사는 곳 PNG 다운로드">PNG</a><a href="gallery/openings/walk-spreads.pdf?v=2cf5706b67#page=1" aria-label="우리가 사는 곳 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-27" data-id="27" data-kind="표지" data-unit="" data-key="교재 표지 창으로 보는 나주 옛지도 표지  창으로 보는 나주 옛지도  100번 창으로 보는 나주 옛지도">
+      <li id="art-24" data-ref="삽화-24" data-kind="원고 수록" data-type="본문" data-unit="1단원" data-pages="2" data-key="02 나주의 상징물 (2쪽).png 나주의 상징물 나주의 상징물과 그 뜻 본문 1단원 나주의 상징물  1단원 · 나주의 상징물 원고 수록">
         <span class="seq">2</span>
-        <div class="grid"><a href="gallery/naju-window-map/front-100.png?v=697f4c6496" data-spread="gallery/naju-window-map/spread-100.png?v=800991a5ac" data-back="gallery/naju-window-map/back-100.png?v=a30388252b">
-          <img loading="lazy" src="gallery/thumbs/front-100.webp?v=10f899d230" alt="100번 표지 · 창으로 보는 나주 옛지도">
-          <span>창으로 보는 나주 옛지도</span>
-        </a></div>
-        <b class="ref">삽화-27</b><span class="place">100번 표지</span>
-        <div class="links"><a download="100번 창으로 보는 나주 옛지도 - 펼침.png" href="gallery/naju-window-map/spread-100.png?v=800991a5ac">PNG</a><a href="gallery/naju-window-map/spread-100.pdf?v=cbd82aab26">PDF</a></div>
-      </li>
-      <li id="art-28" data-id="28" data-kind="표지" data-unit="" data-key="교재 표지 한 장의 나주 옛지도 표지  한 장의 나주 옛지도  18번 한 장의 나주 옛지도">
-        <span class="seq">3</span>
-        <div class="grid"><a href="gallery/naju-map/front-18.png?v=1d83b396a4" data-spread="gallery/naju-map/spread-18.png?v=d9d3452986" data-back="gallery/naju-map/back-18.png?v=4232a767f1">
-          <img loading="lazy" src="gallery/thumbs/front-18.webp?v=77abe20d19" alt="18번 표지 · 한 장의 나주 옛지도">
-          <span>한 장의 나주 옛지도</span>
-        </a></div>
-        <b class="ref">삽화-28</b><span class="place">18번 표지</span>
-        <div class="links"><a download="18번 한 장의 나주 옛지도 - 펼침.png" href="gallery/naju-map/spread-18.png?v=d9d3452986">PNG</a><a href="gallery/naju-map/spread-18.pdf?v=cf2e430b02">PDF</a></div>
-      </li>
-      <li id="art-21" data-id="21" data-kind="단원 도입" data-unit="1단원" data-key="1단원 도입 지도를 보며 영산강을 살피는 두 아이 단원 도입 1단원 우리가 사는 곳 함께 걷는 나주 1단원 · 함께 걷는 나주">
-        <span class="seq">4</span>
-        <div class="grid"><a href="gallery/openings/walk-1.png?v=4b1bb1e88b" data-preview="gallery/thumbs/walk-1.webp?v=be9908e815">
-          <img loading="lazy" src="gallery/thumbs/walk-1.webp?v=be9908e815" alt="1단원 도입 · 우리가 사는 곳">
-          <span>우리가 사는 곳<small>함께 걷는 나주</small></span>
-        </a></div>
-        <b class="ref">삽화-21</b><span class="place">1단원 도입</span>
-        <div class="links"><a download="1단원 - 우리가 사는 곳.png" href="gallery/openings/walk-1.png?v=4b1bb1e88b">PNG</a><a href="gallery/openings/walk-spreads.pdf?v=2cf5706b67#page=1">모음 PDF</a></div>
-      </li>
-      <li id="art-24" data-id="24" data-kind="본문" data-unit="1단원" data-key="나주의 상징물 나주의 상징물과 그 뜻 본문 1단원 나주의 상징물  1단원 · 나주의 상징물">
-        <span class="seq">5</span>
-        <div class="grid"><a href="gallery/unit-1/naju-symbols.png?v=bc9ccdfe96">
-          <img loading="lazy" src="gallery/thumbs/naju-symbols.webp?v=adaf1b4b87" alt="1단원 2쪽 · 나주의 상징물">
-          <span>나주의 상징물</span>
+        <div class="grid"><a href="gallery/unit-1/naju-symbols.png?v=bc9ccdfe96" data-preview="gallery/catalog/art-24.webp?v=60d93d7a75" data-filename="02 나주의 상징물 (2쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-24-sm.webp?v=9d2a13e07a" alt="1단원 2쪽 · 나주의 상징물 · 사진 편집">
+          <span>나주의 상징물<small>사진 편집</small></span>
         </a></div>
         <b class="ref">삽화-24</b><span class="place">1단원 2쪽</span>
-        <div class="links"><a download="나주의 상징물.png" href="gallery/unit-1/naju-symbols.png?v=bc9ccdfe96">PNG</a><a href="gallery/unit-1/naju-symbols.pdf?v=8ddd45fdea">PDF</a></div>
+        <div class="links"><a download="02 나주의 상징물 (2쪽).png" href="gallery/unit-1/naju-symbols.png?v=bc9ccdfe96" aria-label="나주의 상징물 PNG 다운로드">PNG</a><a href="gallery/unit-1/naju-symbols.pdf?v=8ddd45fdea" aria-label="나주의 상징물 PDF">PDF</a></div>
       </li>
-      <li id="art-25" data-id="25" data-kind="본문" data-unit="1단원" data-key="우리 나주 지도 한눈에 보는 우리 나주 지도 본문 1단원 한눈에 보는 우리 나주 지도  1단원 · 한눈에 보는 우리 나주 지도">
-        <span class="seq">6</span>
-        <div class="grid"><a href="gallery/unit-1/naju-map.png?v=89ae767251">
-          <img loading="lazy" src="gallery/thumbs/naju-map.webp?v=ee4efafe0c" alt="1단원 3쪽 · 한눈에 보는 우리 나주 지도">
-          <span>한눈에 보는 우리 나주 지도</span>
+      <li id="art-25" data-ref="삽화-25" data-kind="원고 수록" data-type="본문" data-unit="1단원" data-pages="3" data-key="03 한눈에 보는 우리 나주 지도 - QR 포함 (3쪽).png 우리 나주 지도 한눈에 보는 우리 나주 지도 본문 1단원 한눈에 보는 우리 나주 지도  1단원 · 한눈에 보는 우리 나주 지도 원고 수록">
+        <span class="seq">3</span>
+        <div class="grid"><a href="gallery/unit-1/naju-map.png?v=89ae767251" data-preview="gallery/catalog/art-25.webp?v=c09f22f4bc" data-filename="03 한눈에 보는 우리 나주 지도 - QR 포함 (3쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-25-sm.webp?v=190ad8e61c" alt="1단원 3쪽 · 한눈에 보는 우리 나주 지도 · QR 포함">
+          <span>한눈에 보는 우리 나주 지도<small>QR 포함</small></span>
         </a></div>
         <b class="ref">삽화-25</b><span class="place">1단원 3쪽</span>
-        <div class="links"><a download="한눈에 보는 우리 나주 지도.png" href="gallery/unit-1/naju-map.png?v=89ae767251">PNG</a><a href="gallery/unit-1/naju-map.pdf?v=d36cd82c37">PDF</a></div>
+        <div class="links"><a download="03 한눈에 보는 우리 나주 지도 - QR 포함 (3쪽).png" href="gallery/unit-1/naju-map.png?v=89ae767251" aria-label="한눈에 보는 우리 나주 지도 PNG 다운로드">PNG</a><a href="gallery/unit-1/naju-map.pdf?v=d36cd82c37" aria-label="한눈에 보는 우리 나주 지도 PDF">PDF</a></div>
       </li>
-      <li id="art-26" data-id="26" data-kind="본문" data-unit="1단원" data-key="나주시 백지도 정답 나주시 읍·면·동 백지도 정답 본문 1단원 나주시 백지도 정답 A4 가로 1단원 · 나주시 백지도 정답">
-        <span class="seq">7</span>
-        <div class="grid"><a href="gallery/unit-1/naju-blank-map.png?v=e100bd13d6">
-          <img loading="lazy" src="gallery/thumbs/naju-blank-map.png?v=3a60a1279d" alt="1단원 별도 · 나주시 백지도 정답">
-          <span>나주시 백지도 정답<small>A4 가로</small></span>
-        </a></div>
-        <b class="ref">삽화-26</b><span class="place">1단원 별도</span>
-        <div class="links"><a download="나주시 백지도 정답 - A4 가로.png" href="gallery/unit-1/naju-blank-map.png?v=e100bd13d6">PNG</a><a href="gallery/unit-1/naju-blank-map.pdf?v=3ced7ab737">PDF</a></div>
-      </li>
-      <li id="art-29" data-id="29" data-kind="본문" data-unit="1단원" data-key="나주 알림판 구석구석 나주 알림판 본문 1단원 구석구석 나주 알림판  1단원 13쪽 · 구석구석 나주 알림판">
-        <span class="seq">8</span>
-        <div class="grid"><a href="gallery/unit-1/u1-board.png?v=cc46740336">
-          <img loading="lazy" src="gallery/thumbs/u1-board.webp?v=7cb0fee540" alt="1단원 13쪽 · 구석구석 나주 알림판">
-          <span>구석구석 나주 알림판</span>
+      <li id="art-29" data-ref="삽화-29" data-kind="원고 수록" data-type="본문" data-unit="1단원" data-pages="13" data-key="04 구석구석 나주 알림판 (13쪽).png 나주 알림판 구석구석 나주 알림판 본문 1단원 구석구석 나주 알림판  1단원 13쪽 · 구석구석 나주 알림판 원고 수록">
+        <span class="seq">4</span>
+        <div class="grid"><a href="gallery/unit-1/u1-board.png?v=cc46740336" data-preview="gallery/catalog/art-29.webp?v=113ef89ec7" data-filename="04 구석구석 나주 알림판 (13쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-29-sm.webp?v=f748a595ed" alt="1단원 13쪽 · 구석구석 나주 알림판 · 알림판">
+          <span>구석구석 나주 알림판<small>알림판</small></span>
         </a></div>
         <b class="ref">삽화-29</b><span class="place">1단원 13쪽</span>
-        <div class="links"><a download="13쪽 구석구석 나주 알림판.png" href="gallery/unit-1/u1-board.png?v=cc46740336">PNG</a><a href="gallery/unit-1/u1-board.pdf?v=3b13645c12">PDF</a></div>
+        <div class="links"><a download="04 구석구석 나주 알림판 (13쪽).png" href="gallery/unit-1/u1-board.png?v=cc46740336" aria-label="구석구석 나주 알림판 PNG 다운로드">PNG</a><a href="gallery/unit-1/u1-board.pdf?v=3b13645c12" aria-label="구석구석 나주 알림판 PDF">PDF</a></div>
       </li>
-      <li id="art-31" data-id="31" data-kind="본문" data-unit="1단원" data-key="마스코트 원화 기준 통일본 영상지도 안내 배돌이의 디지털 영상지도 안내 본문 1단원 배돌이의 영상지도 안내 · 가로형  1단원 16쪽 · 디지털 영상지도로 주변 장소 찾기">
-        <span class="seq">9</span>
-        <div class="grid"><a href="gallery/unit-1/u1-guide-wide.png?v=928cd7d0fc">
-          <img loading="lazy" src="gallery/thumbs/u1-guide-wide.webp?v=71972656fc" alt="1단원 16쪽 · 배돌이의 영상지도 안내 · 가로형">
-          <span>배돌이의 영상지도 안내 · 가로형</span>
+      <li id="art-31" data-ref="삽화-31" data-kind="원고 수록" data-type="본문" data-unit="1단원" data-pages="16" data-key="05 배돌이의 영상지도 안내 (16쪽).png 마스코트 원화 기준 통일본 영상지도 안내 배돌이의 디지털 영상지도 안내 본문 1단원 배돌이의 영상지도 안내 · 가로형  1단원 16쪽 · 디지털 영상지도로 주변 장소 찾기 원고 수록">
+        <span class="seq">5</span>
+        <div class="grid"><a href="gallery/unit-1/u1-guide-wide.png?v=928cd7d0fc" data-preview="gallery/catalog/art-31.webp?v=18a04e8bc0" data-filename="05 배돌이의 영상지도 안내 (16쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-31-sm.webp?v=7089fb066f" alt="1단원 16쪽 · 배돌이의 영상지도 안내 · 가로형">
+          <span>배돌이의 영상지도 안내<small>가로형</small></span>
         </a></div>
         <b class="ref">삽화-31</b><span class="place">1단원 16쪽</span>
-        <div class="links"><a download="배돌이_안내_가로형.png" href="gallery/unit-1/u1-guide-wide.png?v=928cd7d0fc">PNG</a><a href="gallery/unit-1/u1-guide-wide.pdf?v=ff3be41952">PDF</a></div>
+        <div class="links"><a download="05 배돌이의 영상지도 안내 (16쪽).png" href="gallery/unit-1/u1-guide-wide.png?v=928cd7d0fc" aria-label="배돌이의 영상지도 안내 PNG 다운로드">PNG</a><a href="gallery/unit-1/u1-guide-wide.pdf?v=ff3be41952" aria-label="배돌이의 영상지도 안내 PDF">PDF</a></div>
       </li>
-      <li id="art-22" data-id="22" data-kind="단원 도입" data-unit="2단원" data-key="2단원 도입 금성관 앞에서 쪽빛 천을 든 두 아이 단원 도입 2단원 일상에서 만나는 과거 함께 걷는 나주 2단원 · 함께 걷는 나주">
-        <span class="seq">10</span>
-        <div class="grid"><a href="gallery/openings/walk-2.png?v=45f65f4c2e" data-preview="gallery/thumbs/walk-2.webp?v=5dd5c3a60a">
-          <img loading="lazy" src="gallery/thumbs/walk-2.webp?v=5dd5c3a60a" alt="2단원 도입 · 일상에서 만나는 과거">
-          <span>일상에서 만나는 과거<small>함께 걷는 나주</small></span>
+      <li id="art-25-qr" data-ref="삽화-25" data-kind="부분 파일" data-type="본문" data-unit="1단원" data-pages="3" data-key="06 나주시 읍면동별 백지도 QR 코드 (3쪽).png  부분 파일">
+        <span class="seq">6</span>
+        <div class="grid"><a href="gallery/catalog/art-25-qr.png?v=9793b3f7cb" data-preview="gallery/catalog/art-25-qr.webp?v=1f17aafd32" data-filename="06 나주시 읍면동별 백지도 QR 코드 (3쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-25-qr-sm.webp?v=4b1cf100b2" alt="1단원 3쪽 · 나주시 읍면동별 백지도 QR 코드 · 부분 파일 · 지도에 포함된 QR">
+          <span>나주시 읍면동별 백지도 QR 코드<small>부분 파일 · 지도에 포함된 QR</small></span>
+        </a></div>
+        <b class="ref">삽화-25</b><span class="place">1단원 3쪽</span>
+        <div class="links"><a download="06 나주시 읍면동별 백지도 QR 코드 (3쪽).png" href="gallery/catalog/art-25-qr.png?v=9793b3f7cb" aria-label="나주시 읍면동별 백지도 QR 코드 PNG 다운로드">PNG</a></div>
+      </li>
+      <li id="art-26" data-ref="삽화-26" data-kind="별도 자료" data-type="별도 자료" data-unit="1단원" data-pages="" data-key="07 나주시 백지도 정답 (A4 가로).png 나주시 백지도 정답 나주시 읍·면·동 백지도 정답 본문 1단원 나주시 백지도 정답 A4 가로 1단원 · 나주시 백지도 정답 백지도 정답 별도 자료">
+        <span class="seq">7</span>
+        <div class="grid"><a href="gallery/unit-1/naju-blank-map.png?v=e100bd13d6" data-preview="gallery/catalog/art-26.webp?v=66f5e969df" data-filename="07 나주시 백지도 정답 (A4 가로).png">
+          <img loading="lazy" src="gallery/catalog/art-26-sm.webp?v=5d3dd665f9" alt="1단원 별도 · 나주시 백지도 정답 · 별도 자료 · A4 가로">
+          <span>나주시 백지도 정답<small>별도 자료 · A4 가로</small></span>
+        </a></div>
+        <b class="ref">삽화-26</b><span class="place">1단원 별도</span>
+        <div class="links"><a download="07 나주시 백지도 정답 (A4 가로).png" href="gallery/unit-1/naju-blank-map.png?v=e100bd13d6" aria-label="나주시 백지도 정답 PNG 다운로드">PNG</a><a href="gallery/unit-1/naju-blank-map.pdf?v=3ced7ab737" aria-label="나주시 백지도 정답 PDF">PDF</a></div>
+      </li>
+      <li id="art-22" data-ref="삽화-22" data-kind="원고 수록" data-type="단원 도입" data-unit="2단원" data-pages="" data-key="01 단원 도입 - 일상에서 만나는 과거.png 2단원 도입 금성관 앞에서 쪽빛 천을 든 두 아이 단원 도입 2단원 일상에서 만나는 과거 함께 걷는 나주 2단원 · 함께 걷는 나주 원고 수록">
+        <span class="seq">8</span>
+        <div class="grid"><a href="gallery/catalog/art-22.png?v=709017dc1f" data-preview="gallery/catalog/art-22.webp?v=949487c0c2" data-filename="01 단원 도입 - 일상에서 만나는 과거.png">
+          <img loading="lazy" src="gallery/catalog/art-22-sm.webp?v=3c138f8511" alt="2단원 도입 · 일상에서 만나는 과거 · 단원 도입">
+          <span>일상에서 만나는 과거<small>단원 도입</small></span>
         </a></div>
         <b class="ref">삽화-22</b><span class="place">2단원 도입</span>
-        <div class="links"><a download="2단원 - 일상에서 만나는 과거.png" href="gallery/openings/walk-2.png?v=45f65f4c2e">PNG</a><a href="gallery/openings/walk-spreads.pdf?v=2cf5706b67#page=2">모음 PDF</a></div>
+        <div class="links"><a download="01 단원 도입 - 일상에서 만나는 과거.png" href="gallery/catalog/art-22.png?v=709017dc1f" aria-label="일상에서 만나는 과거 PNG 다운로드">PNG</a><a href="gallery/openings/walk-spreads.pdf?v=2cf5706b67#page=2" aria-label="일상에서 만나는 과거 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-4" data-id="4" data-kind="단원 도입" data-unit="3단원" data-key="3단원 도입 감나무 광장에서 새 친구를 맞는 아이들 단원 도입 3단원 사회 변화와 다양한 문화 함께 걷는 나주 3단원 · 함께 걷는 나주">
+      <li id="art-36" data-ref="삽화-36" data-kind="원고 수록" data-type="본문" data-unit="2단원" data-pages="23" data-key="02 우리 고장의 이름은 어떻게 바뀌었을까요 - 연표 전체 지면 (23쪽).png 고장 이름의 변화 원고 수록">
+        <span class="seq">9</span>
+        <div class="grid"><a href="gallery/catalog/art-36.png?v=5592ac16f9" data-preview="gallery/catalog/art-36.webp?v=baafe0a69f" data-filename="02 우리 고장의 이름은 어떻게 바뀌었을까요 - 연표 전체 지면 (23쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-36-sm.webp?v=c3824f2d46" alt="2단원 23쪽 · 우리 고장의 이름은 어떻게 바뀌었을까요? · 연표 전체 지면">
+          <span>우리 고장의 이름은 어떻게 바뀌었을까요?<small>연표 전체 지면</small></span>
+        </a></div>
+        <b class="ref">삽화-36</b><span class="place">2단원 23쪽</span>
+        <div class="links"><a download="02 우리 고장의 이름은 어떻게 바뀌었을까요 - 연표 전체 지면 (23쪽).png" href="gallery/catalog/art-36.png?v=5592ac16f9" aria-label="우리 고장의 이름은 어떻게 바뀌었을까요? PNG 다운로드">PNG</a></div>
+      </li>
+      <li id="art-36-timeline" data-ref="삽화-36" data-kind="부분 파일" data-type="본문" data-unit="2단원" data-pages="23" data-key="03 고장 이름의 변화 - 연표만 (23쪽).png 우리 고장의 이름은 어떻게 바뀌었을까요 부분 파일">
+        <span class="seq">10</span>
+        <div class="grid"><a href="gallery/catalog/art-36-timeline.png?v=46e2d9ed2a" data-preview="gallery/catalog/art-36-timeline.webp?v=1a78f57b96" data-filename="03 고장 이름의 변화 - 연표만 (23쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-36-timeline-sm.webp?v=98e0805023" alt="2단원 23쪽 · 고장 이름의 변화 · 부분 파일 · 연표만">
+          <span>고장 이름의 변화<small>부분 파일 · 연표만</small></span>
+        </a></div>
+        <b class="ref">삽화-36</b><span class="place">2단원 23쪽</span>
+        <div class="links"><a download="03 고장 이름의 변화 - 연표만 (23쪽).png" href="gallery/catalog/art-36-timeline.png?v=46e2d9ed2a" aria-label="고장 이름의 변화 PNG 다운로드">PNG</a></div>
+      </li>
+      <li id="art-37" data-ref="삽화-37" data-kind="원고 수록" data-type="본문" data-unit="2단원" data-pages="23 28" data-key="04 궁금해하는 배돌이 (23·28쪽).png 마스코트 캐릭터 원고 수록">
         <span class="seq">11</span>
-        <div class="grid"><a href="gallery/openings/walk-3.png?v=d468938be7" data-preview="gallery/thumbs/walk-3.webp?v=64427ed038">
-          <img loading="lazy" src="gallery/thumbs/walk-3.webp?v=64427ed038" alt="3단원 도입 · 사회 변화와 다양한 문화">
-          <span>사회 변화와 다양한 문화<small>함께 걷는 나주</small></span>
+        <div class="grid"><a href="gallery/catalog/art-37.png?v=a9c0942eb3" data-preview="gallery/catalog/art-37.webp?v=48dea1a464" data-filename="04 궁금해하는 배돌이 (23·28쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-37-sm.webp?v=aaf1166124" alt="2단원 23·28쪽 · 궁금해하는 배돌이 · 마스코트">
+          <span>궁금해하는 배돌이<small>마스코트</small></span>
+        </a></div>
+        <b class="ref">삽화-37</b><span class="place">2단원 23·28쪽</span>
+        <div class="links"><a download="04 궁금해하는 배돌이 (23·28쪽).png" href="gallery/catalog/art-37.png?v=a9c0942eb3" aria-label="궁금해하는 배돌이 PNG 다운로드">PNG</a></div>
+      </li>
+      <li id="art-38" data-ref="삽화-38" data-kind="원고 수록" data-type="본문" data-unit="2단원" data-pages="26" data-key="05 옛 지도를 살펴보는 버드리 (26쪽).png 마스코트 캐릭터 원고 수록">
+        <span class="seq">12</span>
+        <div class="grid"><a href="gallery/catalog/art-38.png?v=e1164a3646" data-preview="gallery/catalog/art-38.webp?v=489518b85c" data-filename="05 옛 지도를 살펴보는 버드리 (26쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-38-sm.webp?v=01a295f175" alt="2단원 26쪽 · 옛 지도를 살펴보는 버드리 · 마스코트">
+          <span>옛 지도를 살펴보는 버드리<small>마스코트</small></span>
+        </a></div>
+        <b class="ref">삽화-38</b><span class="place">2단원 26쪽</span>
+        <div class="links"><a download="05 옛 지도를 살펴보는 버드리 (26쪽).png" href="gallery/catalog/art-38.png?v=e1164a3646" aria-label="옛 지도를 살펴보는 버드리 PNG 다운로드">PNG</a></div>
+      </li>
+      <li id="art-39" data-ref="삽화-39" data-kind="원고 수록" data-type="본문" data-unit="2단원" data-pages="27" data-key="06 모내기하며 노래하는 버드리와 배돌이 (27쪽).png 마스코트 캐릭터 원고 수록">
+        <span class="seq">13</span>
+        <div class="grid"><a href="gallery/catalog/art-39.png?v=3871dc9786" data-preview="gallery/catalog/art-39.webp?v=5e129ec043" data-filename="06 모내기하며 노래하는 버드리와 배돌이 (27쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-39-sm.webp?v=6181b60c03" alt="2단원 27쪽 · 모내기하며 노래하는 버드리와 배돌이 · 마스코트">
+          <span>모내기하며 노래하는 버드리와 배돌이<small>마스코트</small></span>
+        </a></div>
+        <b class="ref">삽화-39</b><span class="place">2단원 27쪽</span>
+        <div class="links"><a download="06 모내기하며 노래하는 버드리와 배돌이 (27쪽).png" href="gallery/catalog/art-39.png?v=3871dc9786" aria-label="모내기하며 노래하는 버드리와 배돌이 PNG 다운로드">PNG</a></div>
+      </li>
+      <li id="art-40" data-ref="삽화-40" data-kind="원고 수록" data-type="본문" data-unit="2단원" data-pages="36" data-key="07 옛날과 오늘날의 사진을 든 홍돌이 (36쪽).png 마스코트 캐릭터 원고 수록">
+        <span class="seq">14</span>
+        <div class="grid"><a href="gallery/catalog/art-40.png?v=f184cf1898" data-preview="gallery/catalog/art-40.webp?v=26e4edf006" data-filename="07 옛날과 오늘날의 사진을 든 홍돌이 (36쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-40-sm.webp?v=46aa11ffad" alt="2단원 36쪽 · 옛날과 오늘날의 사진을 든 홍돌이 · 마스코트">
+          <span>옛날과 오늘날의 사진을 든 홍돌이<small>마스코트</small></span>
+        </a></div>
+        <b class="ref">삽화-40</b><span class="place">2단원 36쪽</span>
+        <div class="links"><a download="07 옛날과 오늘날의 사진을 든 홍돌이 (36쪽).png" href="gallery/catalog/art-40.png?v=f184cf1898" aria-label="옛날과 오늘날의 사진을 든 홍돌이 PNG 다운로드">PNG</a></div>
+      </li>
+      <li id="art-4" data-ref="삽화-4" data-kind="원고 수록" data-type="단원 도입" data-unit="3단원" data-pages="" data-key="01 단원 도입 - 사회 변화와 다양한 문화.png 3단원 도입 감나무 광장에서 새 친구를 맞는 아이들 단원 도입 3단원 사회 변화와 다양한 문화 함께 걷는 나주 3단원 · 함께 걷는 나주 원고 수록">
+        <span class="seq">15</span>
+        <div class="grid"><a href="gallery/openings/walk-3.png?v=d468938be7" data-preview="gallery/catalog/art-4.webp?v=d23bfa976d" data-filename="01 단원 도입 - 사회 변화와 다양한 문화.png">
+          <img loading="lazy" src="gallery/catalog/art-4-sm.webp?v=829bbcf2f0" alt="3단원 도입 · 사회 변화와 다양한 문화 · 단원 도입">
+          <span>사회 변화와 다양한 문화<small>단원 도입</small></span>
         </a></div>
         <b class="ref">삽화-4</b><span class="place">3단원 도입</span>
-        <div class="links"><a download="3단원 - 사회 변화와 다양한 문화.png" href="gallery/openings/walk-3.png?v=d468938be7">PNG</a><a href="gallery/openings/walk-spreads.pdf?v=2cf5706b67#page=3">모음 PDF</a></div>
+        <div class="links"><a download="01 단원 도입 - 사회 변화와 다양한 문화.png" href="gallery/openings/walk-3.png?v=d468938be7" aria-label="사회 변화와 다양한 문화 PNG 다운로드">PNG</a><a href="gallery/openings/walk-spreads.pdf?v=2cf5706b67#page=3" aria-label="사회 변화와 다양한 문화 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-5" data-id="5" data-kind="본문" data-unit="3단원" data-key="옛날의 농사 논에서 물과 온도를 살피는 농부 본문 3단원 논물 온도 재기 옛날의 농사 3단원 5쪽 · 옛날 · 논물 온도 재기">
-        <span class="seq">12</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-05.jpg?v=699786b67d">
-          <img loading="lazy" src="gallery/thumbs/u3-05.webp?v=6e8385ecf4" alt="3단원 5쪽 · 논물 온도 재기">
-          <span>논물 온도 재기<small>옛날의 농사</small></span>
+      <li id="art-5" data-ref="삽화-5" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="5" data-key="02 논물 온도 재기 (5쪽).png 옛날의 농사 논에서 물과 온도를 살피는 농부 본문 3단원 논물 온도 재기 옛날의 농사 3단원 5쪽 · 옛날 · 논물 온도 재기 원고 수록">
+        <span class="seq">16</span>
+        <div class="grid"><a href="gallery/catalog/art-5.png?v=a34cc2021b" data-preview="gallery/catalog/art-5.webp?v=aaa9cad97c" data-filename="02 논물 온도 재기 (5쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-5-sm.webp?v=e497dd9645" alt="3단원 5쪽 · 논물 온도 재기 · 옛날 ①">
+          <span>논물 온도 재기<small>옛날 ①</small></span>
         </a></div>
         <b class="ref">삽화-5</b><span class="place">3단원 5쪽</span>
-        <div class="links"><a download="3단원 5쪽 - 삽화-05 논물 온도 재기.jpg" href="gallery/units-3-4/u3-05.jpg?v=699786b67d">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=1">모음 PDF</a></div>
+        <div class="links"><a download="02 논물 온도 재기 (5쪽).png" href="gallery/catalog/art-5.png?v=a34cc2021b" aria-label="논물 온도 재기 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=1" aria-label="논물 온도 재기 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-6" data-id="6" data-kind="본문" data-unit="3단원" data-key="오늘날의 농사 스마트폰으로 스마트팜 센서값 확인하기 본문 3단원 스마트팜 센서 확인하기 오늘날의 농사 3단원 5쪽 · 오늘날 · 스마트팜 센서 확인하기">
-        <span class="seq">13</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-06.jpg?v=1285e7f384">
-          <img loading="lazy" src="gallery/thumbs/u3-06.webp?v=1fa43cfc5d" alt="3단원 5쪽 · 스마트팜 센서 확인하기">
-          <span>스마트팜 센서 확인하기<small>오늘날의 농사</small></span>
+      <li id="art-6" data-ref="삽화-6" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="5" data-key="03 스마트팜 센서 확인 (5쪽).png 오늘날의 농사 스마트폰으로 스마트팜 센서값 확인하기 본문 3단원 스마트팜 센서 확인하기 오늘날의 농사 3단원 5쪽 · 오늘날 · 스마트팜 센서 확인하기 원고 수록">
+        <span class="seq">17</span>
+        <div class="grid"><a href="gallery/catalog/art-6.png?v=9ee83c9b15" data-preview="gallery/catalog/art-6.webp?v=9ced4245ec" data-filename="03 스마트팜 센서 확인 (5쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-6-sm.webp?v=d618066eae" alt="3단원 5쪽 · 스마트팜 센서 확인 · 오늘날 ㉮">
+          <span>스마트팜 센서 확인<small>오늘날 ㉮</small></span>
         </a></div>
         <b class="ref">삽화-6</b><span class="place">3단원 5쪽</span>
-        <div class="links"><a download="3단원 5쪽 - 삽화-06 스마트팜 센서 확인.jpg" href="gallery/units-3-4/u3-06.jpg?v=1285e7f384">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=2">모음 PDF</a></div>
+        <div class="links"><a download="03 스마트팜 센서 확인 (5쪽).png" href="gallery/catalog/art-6.png?v=9ee83c9b15" aria-label="스마트팜 센서 확인 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=2" aria-label="스마트팜 센서 확인 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-7" data-id="7" data-kind="본문" data-unit="3단원" data-key="옛날의 민원 민원 창구에 줄 서서 기다리기 본문 3단원 민원 창구에서 기다리기 옛날의 민원 3단원 5쪽 · 옛날 · 민원 창구에서 기다리기">
-        <span class="seq">14</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-07.jpg?v=46d9a434ed">
-          <img loading="lazy" src="gallery/thumbs/u3-07.webp?v=ab119f8ede" alt="3단원 5쪽 · 민원 창구에서 기다리기">
-          <span>민원 창구에서 기다리기<small>옛날의 민원</small></span>
+      <li id="art-7" data-ref="삽화-7" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="5" data-key="04 민원 창구에서 기다리기 (5쪽).png 옛날의 민원 민원 창구에 줄 서서 기다리기 본문 3단원 민원 창구에서 기다리기 옛날의 민원 3단원 5쪽 · 옛날 · 민원 창구에서 기다리기 원고 수록">
+        <span class="seq">18</span>
+        <div class="grid"><a href="gallery/catalog/art-7.png?v=e569e02f77" data-preview="gallery/catalog/art-7.webp?v=0053c811fe" data-filename="04 민원 창구에서 기다리기 (5쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-7-sm.webp?v=d0c5b9fef8" alt="3단원 5쪽 · 민원 창구에서 기다리기 · 옛날 ②">
+          <span>민원 창구에서 기다리기<small>옛날 ②</small></span>
         </a></div>
         <b class="ref">삽화-7</b><span class="place">3단원 5쪽</span>
-        <div class="links"><a download="3단원 5쪽 - 삽화-07 민원 창구에서 기다리기.jpg" href="gallery/units-3-4/u3-07.jpg?v=46d9a434ed">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=3">모음 PDF</a></div>
+        <div class="links"><a download="04 민원 창구에서 기다리기 (5쪽).png" href="gallery/catalog/art-7.png?v=e569e02f77" aria-label="민원 창구에서 기다리기 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=3" aria-label="민원 창구에서 기다리기 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-8" data-id="8" data-kind="본문" data-unit="3단원" data-key="오늘날의 민원 무인민원 발급기에서 서류 받기 본문 3단원 무인민원발급기에서 서류 받기 오늘날의 민원 3단원 5쪽 · 오늘날 · 무인민원발급기에서 서류 받기">
-        <span class="seq">15</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-08.jpg?v=7ce0d6de09">
-          <img loading="lazy" src="gallery/thumbs/u3-08.webp?v=ab097f2c85" alt="3단원 5쪽 · 무인민원발급기에서 서류 받기">
-          <span>무인민원발급기에서 서류 받기<small>오늘날의 민원</small></span>
+      <li id="art-8" data-ref="삽화-8" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="5" data-key="05 무인민원발급기 이용 (5쪽).png 오늘날의 민원 무인민원 발급기에서 서류 받기 본문 3단원 무인민원발급기에서 서류 받기 오늘날의 민원 3단원 5쪽 · 오늘날 · 무인민원발급기에서 서류 받기 원고 수록">
+        <span class="seq">19</span>
+        <div class="grid"><a href="gallery/catalog/art-8.png?v=60a8bc7640" data-preview="gallery/catalog/art-8.webp?v=d51192e1e3" data-filename="05 무인민원발급기 이용 (5쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-8-sm.webp?v=e2e5618133" alt="3단원 5쪽 · 무인민원발급기 이용 · 오늘날 ㉯">
+          <span>무인민원발급기 이용<small>오늘날 ㉯</small></span>
         </a></div>
         <b class="ref">삽화-8</b><span class="place">3단원 5쪽</span>
-        <div class="links"><a download="3단원 5쪽 - 삽화-08 무인민원발급기 이용.jpg" href="gallery/units-3-4/u3-08.jpg?v=7ce0d6de09">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=4">모음 PDF</a></div>
+        <div class="links"><a download="05 무인민원발급기 이용 (5쪽).png" href="gallery/catalog/art-8.png?v=60a8bc7640" aria-label="무인민원발급기 이용 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=4" aria-label="무인민원발급기 이용 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-9" data-id="9" data-kind="본문" data-unit="3단원" data-key="옛날의 버스 이용 정류장에서 버스 기다리기 본문 3단원 정류장에서 버스 기다리기 옛날의 버스 이용 3단원 5쪽 · 옛날 · 정류장에서 버스 기다리기">
-        <span class="seq">16</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-09.jpg?v=fe14bc05e3">
-          <img loading="lazy" src="gallery/thumbs/u3-09.webp?v=a89c777ffe" alt="3단원 5쪽 · 정류장에서 버스 기다리기">
-          <span>정류장에서 버스 기다리기<small>옛날의 버스 이용</small></span>
+      <li id="art-9" data-ref="삽화-9" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="5" data-key="06 정류장에서 버스 기다리기 (5쪽).png 옛날의 버스 이용 정류장에서 버스 기다리기 본문 3단원 정류장에서 버스 기다리기 옛날의 버스 이용 3단원 5쪽 · 옛날 · 정류장에서 버스 기다리기 원고 수록">
+        <span class="seq">20</span>
+        <div class="grid"><a href="gallery/catalog/art-9.png?v=d692997dc6" data-preview="gallery/catalog/art-9.webp?v=a34fc4faaa" data-filename="06 정류장에서 버스 기다리기 (5쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-9-sm.webp?v=840aa87902" alt="3단원 5쪽 · 정류장에서 버스 기다리기 · 옛날 ③">
+          <span>정류장에서 버스 기다리기<small>옛날 ③</small></span>
         </a></div>
         <b class="ref">삽화-9</b><span class="place">3단원 5쪽</span>
-        <div class="links"><a download="3단원 5쪽 - 삽화-09 정류장에서 버스 기다리기.jpg" href="gallery/units-3-4/u3-09.jpg?v=fe14bc05e3">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=5">모음 PDF</a></div>
+        <div class="links"><a download="06 정류장에서 버스 기다리기 (5쪽).png" href="gallery/catalog/art-9.png?v=d692997dc6" aria-label="정류장에서 버스 기다리기 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=5" aria-label="정류장에서 버스 기다리기 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-10" data-id="10" data-kind="본문" data-unit="3단원" data-key="오늘날의 버스 이용 전광판으로 버스 도착 시간 확인하기 본문 3단원 버스 도착 시간 확인하기 오늘날의 버스 이용 3단원 5쪽 · 오늘날 · 버스 도착 시간 확인하기">
-        <span class="seq">17</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-10.jpg?v=6bff9d671f">
-          <img loading="lazy" src="gallery/thumbs/u3-10.webp?v=849caf4230" alt="3단원 5쪽 · 버스 도착 시간 확인하기">
-          <span>버스 도착 시간 확인하기<small>오늘날의 버스 이용</small></span>
+      <li id="art-10" data-ref="삽화-10" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="5" data-key="07 버스 도착 시간 확인 (5쪽).png 오늘날의 버스 이용 전광판으로 버스 도착 시간 확인하기 본문 3단원 버스 도착 시간 확인하기 오늘날의 버스 이용 3단원 5쪽 · 오늘날 · 버스 도착 시간 확인하기 원고 수록">
+        <span class="seq">21</span>
+        <div class="grid"><a href="gallery/catalog/art-10.png?v=185811c80f" data-preview="gallery/catalog/art-10.webp?v=2451645801" data-filename="07 버스 도착 시간 확인 (5쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-10-sm.webp?v=771fb95f70" alt="3단원 5쪽 · 버스 도착 시간 확인 · 오늘날 ㉰">
+          <span>버스 도착 시간 확인<small>오늘날 ㉰</small></span>
         </a></div>
         <b class="ref">삽화-10</b><span class="place">3단원 5쪽</span>
-        <div class="links"><a download="3단원 5쪽 - 삽화-10 버스 도착 시간 확인.jpg" href="gallery/units-3-4/u3-10.jpg?v=6bff9d671f">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=6">모음 PDF</a></div>
+        <div class="links"><a download="07 버스 도착 시간 확인 (5쪽).png" href="gallery/catalog/art-10.png?v=185811c80f" aria-label="버스 도착 시간 확인 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=6" aria-label="버스 도착 시간 확인 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-11" data-id="11" data-kind="본문" data-unit="3단원" data-key="옛날의 길 찾기 종이 지도를 펼쳐 어르신께 길 묻기 본문 3단원 종이 지도를 펴고 길 묻기 옛날의 길 찾기 3단원 5쪽 · 옛날 · 종이 지도를 펴고 길 묻기">
-        <span class="seq">18</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-11.jpg?v=12b6248bbd">
-          <img loading="lazy" src="gallery/thumbs/u3-11.webp?v=5a7ae237cb" alt="3단원 5쪽 · 종이 지도를 펴고 길 묻기">
-          <span>종이 지도를 펴고 길 묻기<small>옛날의 길 찾기</small></span>
+      <li id="art-11" data-ref="삽화-11" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="5" data-key="08 종이 지도로 길 묻기 (5쪽).png 옛날의 길 찾기 종이 지도를 펼쳐 어르신께 길 묻기 본문 3단원 종이 지도를 펴고 길 묻기 옛날의 길 찾기 3단원 5쪽 · 옛날 · 종이 지도를 펴고 길 묻기 원고 수록">
+        <span class="seq">22</span>
+        <div class="grid"><a href="gallery/catalog/art-11.png?v=77663d55aa" data-preview="gallery/catalog/art-11.webp?v=eaedd5681a" data-filename="08 종이 지도로 길 묻기 (5쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-11-sm.webp?v=7703136c19" alt="3단원 5쪽 · 종이 지도로 길 묻기 · 옛날 ④">
+          <span>종이 지도로 길 묻기<small>옛날 ④</small></span>
         </a></div>
         <b class="ref">삽화-11</b><span class="place">3단원 5쪽</span>
-        <div class="links"><a download="3단원 5쪽 - 삽화-11 종이 지도로 길 묻기.jpg" href="gallery/units-3-4/u3-11.jpg?v=12b6248bbd">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=7">모음 PDF</a></div>
+        <div class="links"><a download="08 종이 지도로 길 묻기 (5쪽).png" href="gallery/catalog/art-11.png?v=77663d55aa" aria-label="종이 지도로 길 묻기 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=7" aria-label="종이 지도로 길 묻기 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-12" data-id="12" data-kind="본문" data-unit="3단원" data-key="오늘날의 길 찾기 길찾기 앱으로 경로 확인하기 본문 3단원 길 찾기 앱으로 경로 확인하기 오늘날의 길 찾기 3단원 5쪽 · 오늘날 · 길 찾기 앱으로 경로 확인하기">
-        <span class="seq">19</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-12.jpg?v=8ecca4b331">
-          <img loading="lazy" src="gallery/thumbs/u3-12.webp?v=70c79d9e8e" alt="3단원 5쪽 · 길 찾기 앱으로 경로 확인하기">
-          <span>길 찾기 앱으로 경로 확인하기<small>오늘날의 길 찾기</small></span>
+      <li id="art-12" data-ref="삽화-12" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="5" data-key="09 길 찾기 앱으로 경로 확인 (5쪽).png 오늘날의 길 찾기 길찾기 앱으로 경로 확인하기 본문 3단원 길 찾기 앱으로 경로 확인하기 오늘날의 길 찾기 3단원 5쪽 · 오늘날 · 길 찾기 앱으로 경로 확인하기 원고 수록">
+        <span class="seq">23</span>
+        <div class="grid"><a href="gallery/catalog/art-12.png?v=494aa6f444" data-preview="gallery/catalog/art-12.webp?v=727856a060" data-filename="09 길 찾기 앱으로 경로 확인 (5쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-12-sm.webp?v=037d25c8c7" alt="3단원 5쪽 · 길 찾기 앱으로 경로 확인 · 오늘날 ㉱">
+          <span>길 찾기 앱으로 경로 확인<small>오늘날 ㉱</small></span>
         </a></div>
         <b class="ref">삽화-12</b><span class="place">3단원 5쪽</span>
-        <div class="links"><a download="3단원 5쪽 - 삽화-12 길찾기 앱으로 경로 확인.jpg" href="gallery/units-3-4/u3-12.jpg?v=8ecca4b331">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=8">모음 PDF</a></div>
+        <div class="links"><a download="09 길 찾기 앱으로 경로 확인 (5쪽).png" href="gallery/catalog/art-12.png?v=494aa6f444" aria-label="길 찾기 앱으로 경로 확인 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=8" aria-label="길 찾기 앱으로 경로 확인 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-13" data-id="13" data-kind="본문" data-unit="3단원" data-key="잘못된 정보 인공지능이 잘못된 정보를 주는 모습 본문 3단원 인공지능의 잘못된 답  3단원 6쪽 · 인공지능의 잘못된 답">
-        <span class="seq">20</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-13.jpg?v=64f7fa7a53">
-          <img loading="lazy" src="gallery/thumbs/u3-13.webp?v=5dc43b974a" alt="3단원 6쪽 · 인공지능의 잘못된 답">
-          <span>인공지능의 잘못된 답</span>
+      <li id="art-13" data-ref="삽화-13" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="6" data-key="10 인공지능의 잘못된 답 (6쪽).png 잘못된 정보 인공지능이 잘못된 정보를 주는 모습 본문 3단원 인공지능의 잘못된 답  3단원 6쪽 · 인공지능의 잘못된 답 원고 수록">
+        <span class="seq">24</span>
+        <div class="grid"><a href="gallery/catalog/art-13.png?v=0911ec76b0" data-preview="gallery/catalog/art-13.webp?v=01741cc450" data-filename="10 인공지능의 잘못된 답 (6쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-13-sm.webp?v=8454b6895e" alt="3단원 6쪽 · 인공지능의 잘못된 답 · 문제점 ①">
+          <span>인공지능의 잘못된 답<small>문제점 ①</small></span>
         </a></div>
         <b class="ref">삽화-13</b><span class="place">3단원 6쪽</span>
-        <div class="links"><a download="3단원 6쪽 - 삽화-13 인공지능의 잘못된 답.jpg" href="gallery/units-3-4/u3-13.jpg?v=64f7fa7a53">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=9">모음 PDF</a></div>
+        <div class="links"><a download="10 인공지능의 잘못된 답 (6쪽).png" href="gallery/catalog/art-13.png?v=0911ec76b0" aria-label="인공지능의 잘못된 답 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=9" aria-label="인공지능의 잘못된 답 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-14" data-id="14" data-kind="본문" data-unit="3단원" data-key="정답에 의존 인공지능에 곱셈 문제의 답을 묻는 학생 본문 3단원 곱셈 문제의 답을 묻는 학생  3단원 6쪽 · 곱셈 문제의 답을 묻는 학생">
-        <span class="seq">21</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-14.jpg?v=d29d1048be">
-          <img loading="lazy" src="gallery/thumbs/u3-14.webp?v=f1f4e4b83b" alt="3단원 6쪽 · 곱셈 문제의 답을 묻는 학생">
-          <span>곱셈 문제의 답을 묻는 학생</span>
+      <li id="art-14" data-ref="삽화-14" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="6" data-key="11 수학 문제와 인공지능 (6쪽).png 정답에 의존 인공지능에 곱셈 문제의 답을 묻는 학생 본문 3단원 곱셈 문제의 답을 묻는 학생  3단원 6쪽 · 곱셈 문제의 답을 묻는 학생 원고 수록">
+        <span class="seq">25</span>
+        <div class="grid"><a href="gallery/catalog/art-14.png?v=794ab26f90" data-preview="gallery/catalog/art-14.webp?v=679cc3e71b" data-filename="11 수학 문제와 인공지능 (6쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-14-sm.webp?v=d4412d533e" alt="3단원 6쪽 · 수학 문제와 인공지능 · 문제점 ②">
+          <span>수학 문제와 인공지능<small>문제점 ②</small></span>
         </a></div>
         <b class="ref">삽화-14</b><span class="place">3단원 6쪽</span>
-        <div class="links"><a download="3단원 6쪽 - 삽화-14 수학 문제와 인공지능.jpg" href="gallery/units-3-4/u3-14.jpg?v=d29d1048be">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=10">모음 PDF</a></div>
+        <div class="links"><a download="11 수학 문제와 인공지능 (6쪽).png" href="gallery/catalog/art-14.png?v=794ab26f90" aria-label="수학 문제와 인공지능 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=10" aria-label="수학 문제와 인공지능 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-15" data-id="15" data-kind="본문" data-unit="3단원" data-key="가짜 사진 유포 합성 사진으로 오해받는 학생 본문 3단원 합성 사진으로 오해받은 아이  3단원 6쪽 · 합성 사진으로 오해받은 아이">
-        <span class="seq">22</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-15.jpg?v=b5a5305fe8">
-          <img loading="lazy" src="gallery/thumbs/u3-15.webp?v=0881841ee1" alt="3단원 6쪽 · 합성 사진으로 오해받은 아이">
-          <span>합성 사진으로 오해받은 아이</span>
+      <li id="art-15" data-ref="삽화-15" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="6" data-key="12 가짜 사진 유포 (6쪽).png 가짜 사진 유포 합성 사진으로 오해받는 학생 본문 3단원 합성 사진으로 오해받은 아이  3단원 6쪽 · 합성 사진으로 오해받은 아이 원고 수록">
+        <span class="seq">26</span>
+        <div class="grid"><a href="gallery/catalog/art-15.png?v=a2a8af9e76" data-preview="gallery/catalog/art-15.webp?v=527259f7dd" data-filename="12 가짜 사진 유포 (6쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-15-sm.webp?v=307ca8d8a1" alt="3단원 6쪽 · 가짜 사진 유포 · 문제점 ③">
+          <span>가짜 사진 유포<small>문제점 ③</small></span>
         </a></div>
         <b class="ref">삽화-15</b><span class="place">3단원 6쪽</span>
-        <div class="links"><a download="3단원 6쪽 - 삽화-15 가짜 사진 유포.jpg" href="gallery/units-3-4/u3-15.jpg?v=b5a5305fe8">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=11">모음 PDF</a></div>
+        <div class="links"><a download="12 가짜 사진 유포 (6쪽).png" href="gallery/catalog/art-15.png?v=a2a8af9e76" aria-label="가짜 사진 유포 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=11" aria-label="가짜 사진 유포 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-16" data-id="16" data-kind="본문" data-unit="3단원" data-key="사생활 노출 사적인 대화가 친구들에게 퍼지는 모습 본문 3단원 사적인 대화가 퍼지는 모습  3단원 6쪽 · 사적인 대화가 퍼지는 모습">
-        <span class="seq">23</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-16.jpg?v=49082bc942">
-          <img loading="lazy" src="gallery/thumbs/u3-16.webp?v=33f469e342" alt="3단원 6쪽 · 사적인 대화가 퍼지는 모습">
-          <span>사적인 대화가 퍼지는 모습</span>
+      <li id="art-16" data-ref="삽화-16" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="6" data-key="13 사생활 노출 (6쪽).png 사생활 노출 사적인 대화가 친구들에게 퍼지는 모습 본문 3단원 사적인 대화가 퍼지는 모습  3단원 6쪽 · 사적인 대화가 퍼지는 모습 원고 수록">
+        <span class="seq">27</span>
+        <div class="grid"><a href="gallery/catalog/art-16.png?v=36fdf96ec9" data-preview="gallery/catalog/art-16.webp?v=80ae63bcbf" data-filename="13 사생활 노출 (6쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-16-sm.webp?v=64685df0d0" alt="3단원 6쪽 · 사생활 노출 · 문제점 ④">
+          <span>사생활 노출<small>문제점 ④</small></span>
         </a></div>
         <b class="ref">삽화-16</b><span class="place">3단원 6쪽</span>
-        <div class="links"><a download="3단원 6쪽 - 삽화-16 사생활 노출.jpg" href="gallery/units-3-4/u3-16.jpg?v=49082bc942">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=12">모음 PDF</a></div>
+        <div class="links"><a download="13 사생활 노출 (6쪽).png" href="gallery/catalog/art-16.png?v=36fdf96ec9" aria-label="사생활 노출 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=12" aria-label="사생활 노출 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-17" data-id="17" data-kind="본문" data-unit="3단원" data-key="마스코트 원화 기준 통일본 홍돌이 스마트폰을 보여 주며 엄지를 든 홍돌이 본문 3단원 엄지를 든 홍돌이 마스코트 3단원 6쪽 · 스마트폰을 보여 주며 엄지를 든 홍돌이">
-        <span class="seq">24</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-p06-hongdori.png?v=a6770d60c9">
-          <img loading="lazy" src="gallery/thumbs/hongdori-new-22.webp?v=ae9d2a60e7" alt="3단원 6쪽 · 엄지를 든 홍돌이">
+      <li id="art-17" data-ref="삽화-17" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="6" data-key="14 엄지를 든 홍돌이 (6쪽).png 마스코트 원화 기준 통일본 홍돌이 스마트폰을 보여 주며 엄지를 든 홍돌이 본문 3단원 엄지를 든 홍돌이 마스코트 3단원 6쪽 · 스마트폰을 보여 주며 엄지를 든 홍돌이 마스코트 캐릭터 원고 수록">
+        <span class="seq">28</span>
+        <div class="grid"><a href="gallery/units-3-4/u3-p06-hongdori.png?v=a6770d60c9" data-preview="gallery/catalog/art-17.webp?v=8de1b9023b" data-filename="14 엄지를 든 홍돌이 (6쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-17-sm.webp?v=87637b729a" alt="3단원 6쪽 · 엄지를 든 홍돌이 · 마스코트">
           <span>엄지를 든 홍돌이<small>마스코트</small></span>
         </a></div>
         <b class="ref">삽화-17</b><span class="place">3단원 6쪽</span>
-        <div class="links"><a download="06쪽 마스코트 01 - 홍돌이 대화.png" href="gallery/units-3-4/u3-p06-hongdori.png?v=a6770d60c9">PNG</a></div>
+        <div class="links"><a download="14 엄지를 든 홍돌이 (6쪽).png" href="gallery/units-3-4/u3-p06-hongdori.png?v=a6770d60c9" aria-label="엄지를 든 홍돌이 PNG 다운로드">PNG</a></div>
       </li>
-      <li id="art-18" data-id="18" data-kind="본문" data-unit="3단원" data-key="마스코트 원화 기준 통일본 버드리 검지를 들어 주의를 당부하는 버드리 본문 3단원 검지를 든 버드리 마스코트 3단원 6쪽 · 검지를 들어 주의를 당부하는 버드리">
-        <span class="seq">25</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-p06-beodeuri.png?v=0fa1010821">
-          <img loading="lazy" src="gallery/thumbs/beodeuri-new-23.webp?v=0fbc6b2b96" alt="3단원 6쪽 · 검지를 든 버드리">
+      <li id="art-18" data-ref="삽화-18" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="6" data-key="15 검지를 든 버드리 (6쪽).png 마스코트 원화 기준 통일본 버드리 검지를 들어 주의를 당부하는 버드리 본문 3단원 검지를 든 버드리 마스코트 3단원 6쪽 · 검지를 들어 주의를 당부하는 버드리 마스코트 캐릭터 원고 수록">
+        <span class="seq">29</span>
+        <div class="grid"><a href="gallery/units-3-4/u3-p06-beodeuri.png?v=0fa1010821" data-preview="gallery/catalog/art-18.webp?v=802bb0eea3" data-filename="15 검지를 든 버드리 (6쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-18-sm.webp?v=771fa8ccf1" alt="3단원 6쪽 · 검지를 든 버드리 · 마스코트">
           <span>검지를 든 버드리<small>마스코트</small></span>
         </a></div>
         <b class="ref">삽화-18</b><span class="place">3단원 6쪽</span>
-        <div class="links"><a download="06쪽 마스코트 02 - 버드리 대화.png" href="gallery/units-3-4/u3-p06-beodeuri.png?v=0fa1010821">PNG</a></div>
+        <div class="links"><a download="15 검지를 든 버드리 (6쪽).png" href="gallery/units-3-4/u3-p06-beodeuri.png?v=0fa1010821" aria-label="검지를 든 버드리 PNG 다운로드">PNG</a></div>
       </li>
-      <li id="art-19" data-id="19" data-kind="본문" data-unit="3단원" data-key="마스코트 원화 기준 통일본 배돌이 고개를 갸웃하며 질문하는 배돌이 본문 3단원 질문하는 배돌이 마스코트 3단원 6쪽 · 고개를 갸웃하며 질문하는 배돌이">
-        <span class="seq">26</span>
-        <div class="grid"><a href="gallery/units-3-4/u3-p06-baedori.png?v=03c40c5c19">
-          <img loading="lazy" src="gallery/thumbs/baedori-new-22.webp?v=1b4e16290a" alt="3단원 6쪽 · 질문하는 배돌이">
+      <li id="art-19" data-ref="삽화-19" data-kind="원고 수록" data-type="본문" data-unit="3단원" data-pages="6" data-key="16 질문하는 배돌이 (6쪽).png 마스코트 원화 기준 통일본 배돌이 고개를 갸웃하며 질문하는 배돌이 본문 3단원 질문하는 배돌이 마스코트 3단원 6쪽 · 고개를 갸웃하며 질문하는 배돌이 마스코트 캐릭터 원고 수록">
+        <span class="seq">30</span>
+        <div class="grid"><a href="gallery/units-3-4/u3-p06-baedori.png?v=03c40c5c19" data-preview="gallery/catalog/art-19.webp?v=4abaa96e3d" data-filename="16 질문하는 배돌이 (6쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-19-sm.webp?v=c1f99d0c9c" alt="3단원 6쪽 · 질문하는 배돌이 · 마스코트">
           <span>질문하는 배돌이<small>마스코트</small></span>
         </a></div>
         <b class="ref">삽화-19</b><span class="place">3단원 6쪽</span>
-        <div class="links"><a download="06쪽 마스코트 03 - 배돌이 대화.png" href="gallery/units-3-4/u3-p06-baedori.png?v=03c40c5c19">PNG</a></div>
+        <div class="links"><a download="16 질문하는 배돌이 (6쪽).png" href="gallery/units-3-4/u3-p06-baedori.png?v=03c40c5c19" aria-label="질문하는 배돌이 PNG 다운로드">PNG</a></div>
       </li>
-      <li id="art-20" data-id="20" data-kind="단원 도입" data-unit="4단원" data-key="4단원 도입 전령과 황포돛배, 열차와 영상 통화 단원 도입 4단원 옛날과 오늘날의 생활 모습 함께 걷는 나주 4단원 · 함께 걷는 나주">
-        <span class="seq">27</span>
-        <div class="grid"><a href="gallery/openings/walk-4.png?v=a9f5a34b43" data-preview="gallery/thumbs/walk-4.webp?v=e30a5c4079">
-          <img loading="lazy" src="gallery/thumbs/walk-4.webp?v=e30a5c4079" alt="4단원 도입 · 옛날과 오늘날의 생활 모습">
-          <span>옛날과 오늘날의 생활 모습<small>함께 걷는 나주</small></span>
+      <li id="art-20" data-ref="삽화-20" data-kind="원고 수록" data-type="단원 도입" data-unit="4단원" data-pages="" data-key="01 단원 도입 - 옛날과 오늘날의 생활 모습.png 4단원 도입 전령과 황포돛배, 열차와 영상 통화 단원 도입 4단원 옛날과 오늘날의 생활 모습 함께 걷는 나주 4단원 · 함께 걷는 나주 원고 수록">
+        <span class="seq">31</span>
+        <div class="grid"><a href="gallery/catalog/art-20.png?v=3770598d25" data-preview="gallery/catalog/art-20.webp?v=e29169bce3" data-filename="01 단원 도입 - 옛날과 오늘날의 생활 모습.png">
+          <img loading="lazy" src="gallery/catalog/art-20-sm.webp?v=80e87d813a" alt="4단원 도입 · 옛날과 오늘날의 생활 모습 · 단원 도입">
+          <span>옛날과 오늘날의 생활 모습<small>단원 도입</small></span>
         </a></div>
         <b class="ref">삽화-20</b><span class="place">4단원 도입</span>
-        <div class="links"><a download="4단원 - 옛날과 오늘날의 생활 모습.png" href="gallery/openings/walk-4.png?v=a9f5a34b43">PNG</a><a href="gallery/openings/walk-spreads.pdf?v=2cf5706b67#page=4">모음 PDF</a></div>
+        <div class="links"><a download="01 단원 도입 - 옛날과 오늘날의 생활 모습.png" href="gallery/catalog/art-20.png?v=3770598d25" aria-label="옛날과 오늘날의 생활 모습 PNG 다운로드">PNG</a><a href="gallery/openings/walk-spreads.pdf?v=2cf5706b67#page=4" aria-label="옛날과 오늘날의 생활 모습 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-1" data-id="1" data-kind="본문" data-unit="4단원" data-key="마스코트 원화 기준 통일본 버드리 영산대교와 전기 버스 사진을 든 버드리 본문 4단원 사진을 든 버드리 마스코트 4단원 2쪽 · 영산대교와 전기 버스 사진을 든 버드리">
-        <span class="seq">28</span>
-        <div class="grid"><a href="gallery/units-3-4/u4-p02-beodeuri.png?v=18199a9913">
-          <img loading="lazy" src="gallery/thumbs/u4-p02-beodeuri.webp?v=3d238f5f48" alt="4단원 2쪽 · 사진을 든 버드리">
+      <li id="photo-1" data-ref="사진-1" data-kind="원고 수록" data-type="사진" data-unit="4단원" data-pages="2" data-key="02 영산교와 자동차 (2쪽).jpg  원고 수록">
+        <span class="seq">32</span>
+        <div class="grid"><a href="gallery/catalog/photo-1.jpg?v=9c28fc7ea0" data-preview="gallery/catalog/photo-1.webp?v=919079bcd6" data-filename="02 영산교와 자동차 (2쪽).jpg">
+          <img loading="lazy" src="gallery/catalog/photo-1-sm.webp?v=1ce8a15206" alt="4단원 2쪽 · 영산교와 자동차 · 사진">
+          <span>영산교와 자동차<small>사진</small></span>
+        </a></div>
+        <b class="ref">사진-1</b><span class="place">4단원 2쪽</span>
+        <div class="links"><a download="02 영산교와 자동차 (2쪽).jpg" href="gallery/catalog/photo-1.jpg?v=9c28fc7ea0" aria-label="영산교와 자동차 JPG 다운로드">JPG</a></div>
+      </li>
+      <li id="art-1" data-ref="삽화-1" data-kind="원고 수록" data-type="본문" data-unit="4단원" data-pages="2" data-key="03 사진을 든 버드리 (2쪽).png 마스코트 원화 기준 통일본 버드리 영산대교와 전기 버스 사진을 든 버드리 본문 4단원 사진을 든 버드리 마스코트 4단원 2쪽 · 영산대교와 전기 버스 사진을 든 버드리 마스코트 캐릭터 원고 수록">
+        <span class="seq">33</span>
+        <div class="grid"><a href="gallery/units-3-4/u4-p02-beodeuri.png?v=18199a9913" data-preview="gallery/catalog/art-1.webp?v=e5d2a4ff3a" data-filename="03 사진을 든 버드리 (2쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-1-sm.webp?v=6c3d463cbb" alt="4단원 2쪽 · 사진을 든 버드리 · 마스코트">
           <span>사진을 든 버드리<small>마스코트</small></span>
         </a></div>
         <b class="ref">삽화-1</b><span class="place">4단원 2쪽</span>
-        <div class="links"><a download="02쪽 마스코트 - 사진을 든 버드리.png" href="gallery/units-3-4/u4-p02-beodeuri.png?v=18199a9913">PNG</a></div>
+        <div class="links"><a download="03 사진을 든 버드리 (2쪽).png" href="gallery/units-3-4/u4-p02-beodeuri.png?v=18199a9913" aria-label="사진을 든 버드리 PNG 다운로드">PNG</a></div>
       </li>
-      <li id="art-2" data-id="2" data-kind="본문" data-unit="4단원" data-key="추석에 만난 가족 추석에 가족이 타고 온 교통수단 본문 4단원 추석에 만난 가족 상표 없는 고속열차와 청회색 꼬리날개 4단원 4쪽 · 추석에 만난 가족">
-        <span class="seq">29</span>
-        <div class="grid"><a href="gallery/units-3-4/u4-02.jpg?v=0a8385804c">
-          <img loading="lazy" src="gallery/thumbs/u4-02.webp?v=86a83c2166" alt="4단원 4쪽 · 추석에 만난 가족">
-          <span>추석에 만난 가족<small>상표 없는 고속열차와 청회색 꼬리날개</small></span>
+      <li id="art-2" data-ref="삽화-2" data-kind="원고 수록" data-type="본문" data-unit="4단원" data-pages="4" data-key="04 추석에 만난 가족 (4쪽).png 추석에 만난 가족 추석에 가족이 타고 온 교통수단 본문 4단원 추석에 만난 가족 상표 없는 고속열차와 청회색 꼬리날개 4단원 4쪽 · 추석에 만난 가족 원고 수록">
+        <span class="seq">34</span>
+        <div class="grid"><a href="gallery/catalog/art-2.png?v=473c652d3b" data-preview="gallery/catalog/art-2.webp?v=260c80300a" data-filename="04 추석에 만난 가족 (4쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-2-sm.webp?v=2726d561f0" alt="4단원 4쪽 · 추석에 만난 가족 · 일기 삽화">
+          <span>추석에 만난 가족<small>일기 삽화</small></span>
         </a></div>
         <b class="ref">삽화-2</b><span class="place">4단원 4쪽</span>
-        <div class="links"><a download="4쪽 추석에 만난 가족.jpg" href="gallery/units-3-4/u4-02.jpg?v=0a8385804c">JPG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=13">모음 PDF</a></div>
+        <div class="links"><a download="04 추석에 만난 가족 (4쪽).png" href="gallery/catalog/art-2.png?v=473c652d3b" aria-label="추석에 만난 가족 PNG 다운로드">PNG</a><a href="gallery/units-3-4/illustrations.pdf?v=7c98077996#page=13" aria-label="추석에 만난 가족 모음 PDF">모음 PDF</a></div>
       </li>
-      <li id="art-3" data-id="3" data-kind="본문" data-unit="4단원" data-key="옛날과 오늘날의 통신수단 옛날과 오늘날 나주의 통신수단 비교 본문 4단원 옛날과 오늘날의 통신수단  4단원 5~6쪽 · 옛날과 오늘날의 통신수단">
-        <span class="seq">30</span>
-        <div class="grid"><a href="gallery/units-3-4/u4-03.jpg?v=14eb4d4ddc">
-          <img loading="lazy" src="gallery/thumbs/u4-03.webp?v=259f69053b" alt="4단원 5~6쪽 · 옛날과 오늘날의 통신수단">
-          <span>옛날과 오늘날의 통신수단</span>
+      <li id="art-3" data-ref="삽화-3" data-kind="원고 수록" data-type="본문" data-unit="4단원" data-pages="5 6" data-key="05 옛날과 오늘날의 통신수단 (5~6쪽).png 옛날과 오늘날의 통신수단 옛날과 오늘날 나주의 통신수단 비교 본문 4단원 옛날과 오늘날의 통신수단  4단원 5~6쪽 · 옛날과 오늘날의 통신수단 원고 수록">
+        <span class="seq">35</span>
+        <div class="grid"><a href="gallery/catalog/art-3.png?v=e84f5bb610" data-preview="gallery/catalog/art-3.webp?v=34c4dd110c" data-filename="05 옛날과 오늘날의 통신수단 (5~6쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-3-sm.webp?v=f72e78ccae" alt="4단원 5~6쪽 · 옛날과 오늘날의 통신수단 · 펼침 삽화">
+          <span>옛날과 오늘날의 통신수단<small>펼침 삽화</small></span>
         </a></div>
         <b class="ref">삽화-3</b><span class="place">4단원 5~6쪽</span>
-        <div class="links"><a download="5~6쪽 통신수단.jpg" href="gallery/units-3-4/u4-03.jpg?v=14eb4d4ddc">JPG</a><a href="gallery/units-3-4/communication.pdf?v=00f2f86d8f">PDF</a></div>
+        <div class="links"><a download="05 옛날과 오늘날의 통신수단 (5~6쪽).png" href="gallery/catalog/art-3.png?v=e84f5bb610" aria-label="옛날과 오늘날의 통신수단 PNG 다운로드">PNG</a><a href="gallery/units-3-4/communication.pdf?v=00f2f86d8f" aria-label="옛날과 오늘날의 통신수단 PDF">PDF</a></div>
       </li>
-      <li id="art-34" data-id="34" data-kind="본문" data-unit="4단원" data-key="마스코트 원화 기준 통일본 배돌이 친구들의 이야기에 귀 기울이는 배돌이 본문 4단원 귀 기울이는 배돌이 마스코트 4단원 7쪽 · 친구들의 이야기에 귀 기울이는 배돌이">
-        <span class="seq">31</span>
-        <div class="grid"><a href="gallery/units-3-4/u4-p07-baedori.png?v=2ac4700a0d">
-          <img loading="lazy" src="gallery/thumbs/u4-p07-baedori.webp?v=8b911a0275" alt="4단원 7쪽 · 귀 기울이는 배돌이">
+      <li id="art-34" data-ref="삽화-34" data-kind="원고 수록" data-type="본문" data-unit="4단원" data-pages="7" data-key="06 귀 기울이는 배돌이 (7쪽).png 마스코트 원화 기준 통일본 배돌이 친구들의 이야기에 귀 기울이는 배돌이 본문 4단원 귀 기울이는 배돌이 마스코트 4단원 7쪽 · 친구들의 이야기에 귀 기울이는 배돌이 마스코트 캐릭터 원고 수록">
+        <span class="seq">36</span>
+        <div class="grid"><a href="gallery/units-3-4/u4-p07-baedori.png?v=2ac4700a0d" data-preview="gallery/catalog/art-34.webp?v=46eab452eb" data-filename="06 귀 기울이는 배돌이 (7쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-34-sm.webp?v=bdc7080023" alt="4단원 7쪽 · 귀 기울이는 배돌이 · 마스코트">
           <span>귀 기울이는 배돌이<small>마스코트</small></span>
         </a></div>
         <b class="ref">삽화-34</b><span class="place">4단원 7쪽</span>
-        <div class="links"><a download="07쪽 마스코트 - 귀 기울이는 배돌이.png" href="gallery/units-3-4/u4-p07-baedori.png?v=2ac4700a0d">PNG</a></div>
+        <div class="links"><a download="06 귀 기울이는 배돌이 (7쪽).png" href="gallery/units-3-4/u4-p07-baedori.png?v=2ac4700a0d" aria-label="귀 기울이는 배돌이 PNG 다운로드">PNG</a></div>
       </li>
-      <li id="art-35" data-id="35" data-kind="본문" data-unit="4단원" data-key="통신수단의 발달 통신수단으로 가까워진 우리 본문 4단원 통신수단으로 가까워진 우리 6컷 만화 · 버스 도착 안내를 듣는 배돌이 4단원 6컷 만화 · 통신수단으로 가까워진 우리">
-        <span class="seq">32</span>
-        <div class="grid"><a href="gallery/units-3-4/u4-communication-comic.png?v=07bd3b8d2f">
-          <img loading="lazy" src="gallery/thumbs/u4-communication-comic.webp?v=e02bdecfeb" alt="4단원 쪽수 미정 · 통신수단으로 가까워진 우리">
-          <span>통신수단으로 가까워진 우리<small>6컷 만화 · 버스 도착 안내를 듣는 배돌이</small></span>
+      <li id="art-35" data-ref="삽화-35" data-kind="원고 수록" data-type="본문" data-unit="4단원" data-pages="8" data-key="07 통신수단으로 가까워진 우리 - 6컷 만화 (8쪽).png 통신수단의 발달 통신수단으로 가까워진 우리 본문 4단원 통신수단으로 가까워진 우리 6컷 만화 · 버스 도착 안내를 듣는 배돌이 4단원 6컷 만화 · 통신수단으로 가까워진 우리 원고 수록">
+        <span class="seq">37</span>
+        <div class="grid"><a href="gallery/units-3-4/u4-communication-comic.png?v=07bd3b8d2f" data-preview="gallery/catalog/art-35.webp?v=6e42798052" data-filename="07 통신수단으로 가까워진 우리 - 6컷 만화 (8쪽).png">
+          <img loading="lazy" src="gallery/catalog/art-35-sm.webp?v=2f1f5c61bb" alt="4단원 8쪽 · 통신수단으로 가까워진 우리 · 6컷 만화">
+          <span>통신수단으로 가까워진 우리<small>6컷 만화</small></span>
         </a></div>
-        <b class="ref">삽화-35</b><span class="place">4단원 쪽수 미정</span>
-        <div class="links"><a download="6컷 만화 - 통신수단으로 가까워진 우리.png" href="gallery/units-3-4/u4-communication-comic.png?v=07bd3b8d2f">PNG</a><a href="gallery/units-3-4/u4-communication-comic.pdf?v=c7611eafc1">PDF</a></div>
+        <b class="ref">삽화-35</b><span class="place">4단원 8쪽</span>
+        <div class="links"><a download="07 통신수단으로 가까워진 우리 - 6컷 만화 (8쪽).png" href="gallery/units-3-4/u4-communication-comic.png?v=07bd3b8d2f" aria-label="통신수단으로 가까워진 우리 PNG 다운로드">PNG</a><a href="gallery/units-3-4/u4-communication-comic.pdf?v=c7611eafc1" aria-label="통신수단으로 가까워진 우리 PDF">PDF</a></div>
       </li>
     </ol>
-    <div class="empty" hidden>조건에 맞는 삽화가 없습니다. <button>전체 보기</button></div>
-    <p class="note"><a href="characters.html?character=body" style="color:var(--green);text-decoration:underline">본문 마스코트 투명 PNG 6점</a> 중 영상지도를 안내하는 배돌이는 1단원 16쪽 가로형 안내에 쓰였습니다.</p>
-    <p class="note">목록 순서와 삽화 번호는 다릅니다. 삽화-30, 삽화-32, 삽화-33은 목록에서 제외했습니다.</p>
+    <div class="empty" hidden>조건에 맞는 자료가 없습니다. <button>전체 보기</button></div>
+    <p class="note">목록 순서는 한글 목록과 같습니다. 파일명 앞의 두 자리는 각 단원 폴더 안의 순서입니다.</p>
+    <p class="note">백지도 QR 코드는 삽화-25, 연표만 담은 그림은 삽화-36의 일부입니다. 백지도 정답(삽화-26)은 별도 자료입니다.</p>
   </main>
   <script>
     (() => {
-    const buttons = [...document.querySelectorAll('.tools button')];
-    const rows = [...document.querySelectorAll('ol li')];
-    const search = document.querySelector('input');
-    const unit = document.querySelector('select');
-    const empty = document.querySelector('.empty');
-    const simplify = s => s.normalize('NFC').toLowerCase().replace(/[\s·-]+/g, '');
-    function filter() {
-      const kind = buttons.find(b => b.getAttribute('aria-pressed') === 'true').textContent;
-      const query = simplify(search.value);
-      const id = query.match(/^(?:삽화)?0*(\d+)$/);
-      let total = 0;
-      for (const row of rows) {
+      const buttons = [...document.querySelectorAll('.tools button')];
+      const rows = [...document.querySelectorAll('.catalog li')];
+      const search = document.querySelector('.tools input');
+      const unit = document.querySelector('#unit');
+      const type = document.querySelector('#type');
+      const empty = document.querySelector('.empty');
+      const simplify = s => s.normalize('NFC').toLowerCase().replace(/[\s·-]+/g, '');
+      function filter() {
+        const kind = buttons.find(b => b.getAttribute('aria-pressed') === 'true').value;
+        const query = simplify(search.value);
+        const terms = search.value.trim().split(/\s+/).map(simplify);
+        const ref = query.match(/^(삽화|사진)?0*(\d+)$/);
         const page = query.match(/^(\d단원)?(\d+)쪽$/);
-        const match = page ? (!page[1] || page[1] === row.dataset.unit) &&
-          row.querySelector('.place').textContent.split(' ').pop().slice(0,-1).split('~').includes(page[2])
-          : id ? Number(row.dataset.id) === Number(id[1])
-          : simplify(row.textContent + row.dataset.key).includes(query);
-        row.hidden = !match || (kind !== '전체' && row.dataset.kind !== kind) ||
-          (unit.value && row.dataset.unit !== unit.value);
-        if (!row.hidden) total++;
+        let total = 0;
+        for (const row of rows) {
+          const data = row.dataset;
+          const text = simplify(data.unit + data.type + row.textContent + data.key);
+          const match = page ? (!page[1] || page[1] === data.unit) &&
+              data.pages.split(' ').includes(String(Number(page[2])))
+            : ref ? data.ref === (ref[1] || '삽화') + '-' + Number(ref[2])
+            : text.includes(query) || terms.every(term => text.includes(term));
+          row.hidden = !match || (kind && data.kind !== kind) ||
+            (unit.value && data.unit !== unit.value) || (type.value && data.type !== type.value);
+          if (!row.hidden) total++;
+        }
+        document.querySelector('output').textContent = total + '개';
+        empty.hidden = total !== 0;
       }
-      document.querySelector('output').textContent = total + '점';
-      empty.hidden = total !== 0;
-    }
-    buttons.forEach(button => button.onclick = () => {
-      buttons.forEach(b => b.setAttribute('aria-pressed', b === button));
-      if (button.textContent === '표지' || button === buttons[0]) unit.value = '';
-      filter();
-    });
-    search.oninput = filter;
-    unit.onchange = () => {
-      if (buttons[1].getAttribute('aria-pressed') === 'true') {
-        buttons[1].setAttribute('aria-pressed', 'false');
-        buttons[0].setAttribute('aria-pressed', 'true');
+      for (const button of buttons) {
+        button.onclick = () => {
+          buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+          filter();
+        };
       }
-      filter();
-    };
-    empty.querySelector('button').onclick = () => {
-      search.value = '';
-      buttons[0].click();
-      search.focus();
-    };
-    window.addEventListener('pageshow', filter);
+      search.oninput = unit.onchange = type.onchange = filter;
+      empty.querySelector('button').onclick = () => {
+        search.value = unit.value = type.value = '';
+        buttons[0].click();
+        search.focus();
+      };
+      window.addEventListener('pageshow', filter);
     })();
   </script>
 </body>

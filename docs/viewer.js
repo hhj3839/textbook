@@ -88,7 +88,7 @@ async function show() {
     ? thumb.alt.split(' — ')[0] : thumb.alt;
   photo.alt = sides.hidden ? thumb.alt : thumb.alt + ' ' + sides.querySelector('[aria-pressed=true]').textContent;
   download.textContent = '원본 다운로드';
-  download.download = decodeURIComponent(source.pathname.split('/').pop());
+  download.download = item.dataset.filename || decodeURIComponent(source.pathname.split('/').pop());
   download.href = source.href;
   download.removeAttribute('target');
   if (source.origin === location.origin) {
