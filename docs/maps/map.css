@@ -1,0 +1,87 @@
+@font-face{font-family:Jua;src:url(jua.woff) format('woff');font-display:swap}
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{--ink:#193931;--quiet:#4c655c;--accent:#11604d;--pale:#e7f5ea;--line:#d8e5de;--paper:#fcfdf9;--bold:Jua,"Noto Sans KR","Malgun Gothic",sans-serif}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.022em;word-break:keep-all}
+a,button{color:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation;transition:background-color .16s,color .16s,transform .16s}
+button{font:inherit;letter-spacing:inherit;border:none;background:none;padding:0}
+:focus-visible{outline:3px solid #b04705;outline-offset:3px}
+::selection{background:#ffdf99;color:#162c23}
+.wrap{max-width:1164px;padding:0 32px;margin:auto}
+header,.brand,.all,.intro,.place,.zoom{display:flex;align-items:center}
+header,.intro{justify-content:space-between}
+header{padding:22px 0}
+.ico{flex:none;width:20px;height:20px}
+.brand{font:22px/1.2 var(--bold);gap:9px;color:var(--accent)}
+.brand .ico{width:25px;height:25px}
+.brand span{font:600 14px/1.4 "Noto Sans KR",sans-serif;color:var(--quiet);margin-left:6px}
+.all{min-height:46px;gap:9px;background:var(--accent);color:white;padding:0 18px;border-radius:12px;font-size:16px;font-weight:700}
+.all:hover{background:#163730}
+h1,h2,p{margin:0}
+h1,.byname,.group h2{font:normal 32px/1.25 var(--bold);letter-spacing:-.024em}
+.intro{margin:12px 0 24px;gap:16px;flex-wrap:wrap}
+.intro p{color:var(--quiet)}
+.place{min-height:55px;gap:12px;font-weight:650;min-width:0;line-height:1.4}
+.place .ico{margin-left:auto;color:var(--quiet);width:16px}
+.place:hover .ico,.place:focus-visible .ico{transform:translateX(2px)}
+.읍{--fill:#ffdd84;--edge:#946422;--tint:#fff6da}
+.면{--fill:#a6e0bc;--edge:#28705b;--tint:#e6f5e9}
+.동{--fill:#b2ddfa;--edge:#39678d;--tint:#e6f2fd}
+.group h2{font-size:24px;display:flex;align-items:center;gap:9px;color:var(--edge)}
+small{font:500 14px/1.5 "Noto Sans KR",sans-serif;color:var(--quiet)}
+.links{display:grid;gap:10px}
+footer{margin:30px 0 24px;color:var(--quiet);font-size:13px;line-height:1.8;text-wrap:pretty}
+footer a{text-decoration:underline;text-underline-offset:3px}
+.b{--paper:#fff}
+.b .intro{justify-content:start;align-items:baseline}
+.both{display:grid;grid-template-columns: minmax(0,1.65fr) minmax(342px,1fr);gap:32px}
+.atlas{position:relative;min-width:0;align-self:start;background:#f0f7f4;border-radius:18px;overflow:hidden}
+.pan{overflow:auto;scrollbar-color:#819f92 transparent;padding:18px}
+.county{width:100%;display:block;overflow:visible}
+.part path{stroke:white;stroke-width:3;stroke-linejoin:round;transition:fill .16s}
+.part.active path,.part:hover path,.part:focus-visible path{fill:#146553;stroke:#134839;stroke-width:4}
+.part:focus-visible{outline:none}
+.county text{font-family:var(--bold);fill:#123e34;paint-order:stroke;stroke:#ffffff99;stroke-width:3;stroke-linejoin:round;pointer-events:bounding-box;letter-spacing:-.02em}
+.county text.active{fill:white;stroke:#146553;stroke-width:5;paint-order:stroke}
+.wave{position:absolute;width:14%;height:auto;left:4%;top:6%;pointer-events:none}
+.zoom{position:absolute;bottom:12px;right:12px;min-height:44px;gap:6px;font-size:15px;font-weight:600;border-radius:12px;background:white;padding:0 14px;color:var(--accent);border:1px solid #b7d5c7}
+.zoom:hover{background:#d5f4e7}
+.atlas.enlarged .wave{display:none}
+.enlarged .pan{aspect-ratio:1.21}
+.enlarged .county{width:210%}
+.byname{font-size:24px}
+.b .group{margin-top:16px}
+.b .group h2{font-size:20px;margin-bottom:8px}
+.b .links{grid-template-columns:repeat(3,1fr);gap:8px}
+.b .place{justify-content:center;min-height:46px;background:var(--tint);border-radius:10px;font-size:17px}
+.b .place.active,.b .place:hover,.b .place:focus-visible{color:white;background:var(--accent)}
+.b .place svg{display:none}
+@media(max-width:950px){
+ .wrap{padding:0 24px}
+ .both{grid-template-columns:1fr;gap:20px}
+ .atlas{width:100%;max-width:680px;margin:auto}
+ .b .links{grid-template-columns:repeat(4,1fr)}
+ .b .group{margin-top:12px}
+}
+@media(max-width:740px){
+ .wrap{padding:0 16px}header{padding:16px 0;gap:8px}
+ .brand{font-size:17px;gap:5px}.brand span{display:none}
+ .brand .ico{width:20px;height:20px}.all{font-size:14px;gap:6px;padding:0 10px;min-height:44px}
+ .all .ico{width:17px}.intro{display:block;margin:6px 0 16px}
+ .intro p{margin-top:4px;font-size:16px;letter-spacing:-.035em}
+ h1{font-size:28px}
+ .pan{padding:8px}.zoom{right:6px;bottom:6px;padding:0 9px;min-width:44px;justify-content:center}
+ .zoom span{position:absolute;clip-path:inset(50%)}
+ .b .links{grid-template-columns:repeat(3,1fr)}.b .place{font-size:16px}
+ .byname{font-size:22px}.b .group h2{font-size:19px}
+ footer{font-size:13px}
+}
+@media(max-width:380px){
+ .wrap{padding:0 12px}.brand .ico{display:none}.brand{font-size:16px}.all{font-size:13px;padding:0 8px}
+ .intro p{font-size:15px}
+}
+@media(prefers-reduced-motion:no-preference){.place:active,.all:active,button:active{transform:scale(.965)}.place .ico{transition:transform .18s ease-out}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.b .읍 .links,.b .동 .links{grid-template-columns:repeat(2,1fr)}
+@media(min-width:741px) and (max-width:950px){.b .동 .links{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:951px){.b .both{align-items:start}.b .index{padding-top:2px}}
+@media(max-width:380px){.intro p{font-size:15px}}
